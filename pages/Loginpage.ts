@@ -4,7 +4,7 @@ import type { Page } from '@playwright/test';
 export class LoginPage {
   constructor(private page: Page) {}
 
-  async open() {await this.page.goto(`${process.env.BASE_URL}/testing/page-objects/shop?a=${process.env.ASSIGNM_token}`
+  async open() {await this.page.goto(`https://thedappled.com/testing/page-objects/shop?a=${process.env.ASSIGNM_token}`
     );
   }
 
