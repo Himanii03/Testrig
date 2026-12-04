@@ -61,6 +61,11 @@ export default defineConfig({
         ...devices['Desktop Safari'],
       },
     },
+    { name: 'mobile',   
+      use: { 
+        ...devices['Pixel 7'] 
+      } 
+    },
     {
       name: 'usd',
       use: {

@@ -2,7 +2,7 @@
 
 import { test, expect } from '@playwright/test';
 
-const practicePage = () => `/testing/annotations-advanced/lab?a=${process.env.Advanced_Token}`;
+const practicePage = () => `https://thedappled.com/testing/annotations-advanced/lab?a=${process.env.Advanced_Token}`;
 
 test.describe('charts', () => {
   test.skip(({ browserName }) => browserName !== 'chromium', 'Charts need Chromium');
