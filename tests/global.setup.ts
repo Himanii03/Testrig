@@ -11,4 +11,4 @@ setup('sign in', async ({ page }) => {
   await page.getByTestId('member-sign-in').click();
   await expect(page.getByTestId('member-status')).toHaveText('Signed in as tester');
   await page.context().storageState({ path: authFile });
-});
+}); 
