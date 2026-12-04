@@ -1,0 +1,25 @@
+//cartpage.ts assignment 3
+
+import { type Page } from '@playwright/test';
+
+export class CartPage {
+  constructor(private page: Page) {}
+
+  async open() {
+    await this.page.goto(
+      `https://thedappled.com/testing/cross-browser/shop?a=dS7X0AGsRvFc${process.env.ASSIGNMENT_TOKEN}`
+    );
+  }
+
+  async opencart() {
+    await this.page.getByText('Cart · 2').click();
+  }
+
+  async order() {
+    await this.page.getByRole('button', { name: /place order/i }).click();
+  }
+
+  get confirmation() {
+    return this.page.getByTestId('order-confirmation');
+  }
+}
