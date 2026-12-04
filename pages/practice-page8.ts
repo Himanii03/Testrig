@@ -1,0 +1,1 @@
+export const practicePage = () => `/testing/parallel-runs/lab?a=${process.env.Parallel_TOKEN}`;

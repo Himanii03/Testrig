@@ -5,8 +5,11 @@ import path from 'path';
 
 import { parse } from 'csv-parse/sync';
 import { test, expect } from '@playwright/test';
-import { practicePage } from './practice-page';
-const records = parse(fs.readFileSync(path.join(__dirname, 'coupons.csv')), { columns: true, skip_empty_lines: true });
+import { practicePage } from './practice-page9';
+const records = parse(
+  fs.readFileSync(path.join(__dirname, '..', 'test_data', 'coupons.csv')),
+  { columns: true, skip_empty_lines: true }
+);
 for (const rec of records) {
   test(`coupon ${rec.code}`, async ({ page }) => {
     await page.goto(practicePage());

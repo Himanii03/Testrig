@@ -1,6 +1,6 @@
 // assignment 8
 import { test, expect } from '@playwright/test';
-import { practicePage } from './practice-page';
+import { practicePage } from '../pages/practice-page8';
 test.describe.configure({ mode: 'parallel' });
 
 for (const name of ['daily', 'weekly', 'monthly', 'yearly']) {

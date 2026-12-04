@@ -1,7 +1,7 @@
 // assignment 11
 
 import { test as setup, expect } from '@playwright/test';
-import { practicePage } from './practice-page';
+import { practicePage } from '../pages/practice-page8';
 const authFile = 'playwright/.auth/user.json';
 
 setup('sign in', async ({ page }) => {

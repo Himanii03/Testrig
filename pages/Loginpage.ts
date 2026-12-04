@@ -4,9 +4,7 @@ import type { Page } from '@playwright/test';
 export class LoginPage {
   constructor(private page: Page) {}
 
-  async open() {
-    await this.page.goto(
-      `${process.env.BASE_URL}/testing/page-objects/shop?a=${process.env.ASSIGNMENT_TOKEN}`
+  async open() {await this.page.goto(`${process.env.BASE_URL}/testing/page-objects/shop?a=${process.env.ASSIGNM_token}`
     );
   }
 
@@ -33,5 +31,4 @@ export class LoginPage {
 
 
 
-//assignment 5 
-//await this.page.goto(`/testing/cross-browser/shop?a=${process.env.ASSIGNMENT_TOKEN}`);
+

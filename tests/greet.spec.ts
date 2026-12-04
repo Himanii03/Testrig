@@ -1,7 +1,7 @@
 // assignment 9 
 
 import { test, expect } from '@playwright/test';
-import { practicePage } from '../pages/practice-page';
+import { practicePage } from '../pages/practice-page11';
 
 const people = [
   { name: 'Alice', expected: 'Hello, Alice!' },
