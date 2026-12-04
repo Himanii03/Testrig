@@ -1,6 +1,6 @@
 // assignment 10
 
-import { test } from './fixtures/fixtures';
+import { test } from '../fixtures/timeouts';
 import { expect } from '@playwright/test';
 
 test('builds the sales report', async ({ signedIn: page }) => {

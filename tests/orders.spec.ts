@@ -12,7 +12,7 @@
   
 // assignment 8
 import { test, expect } from '@playwright/test';
-import { practicePage } from './practice-page10.spec';
+import { practicePage } from '../pages/practice-page10';
   test('create an order', async ({ page }, testInfo) => {
     const id = `order-${testInfo.testId}`;
     testInfo.annotations.push({ type: 'order', description: id });

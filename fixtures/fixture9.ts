@@ -1,7 +1,7 @@
 // // assignment 9 
 
 import { test as base } from '@playwright/test';
-import { practicePage } from '../tests/practice-page9';
+import { practicePage } from '../pages/practice-page9';
 
 export type TestOptions = { person: string };
 export const test = base.extend<TestOptions>({
