@@ -1,2 +1,2 @@
 export const practicePage = (q = '') =>
-  `/testing/parameterize/lab?a=${process.env.Parameterised_Token}${q}`;
+  `https://thedappled.com/testing/parameterize/lab?a=${process.env.Parameterised_Token}${q}`;

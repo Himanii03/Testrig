@@ -1,1 +1,1 @@
-export const practicePage = () => `/testing/timeouts/lab?a=${process.env.ASSIGNMENT_TOKEN}`;
+export const practicePage = () => `https://thedappled.com/testing/timeouts/lab?a=${process.env.ASSIGNMENT_TOKEN}`;

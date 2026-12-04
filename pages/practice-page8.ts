@@ -1,1 +1,1 @@
-export const practicePage = () => `/testing/parallel-runs/lab?a=${process.env.Parallel_TOKEN}`;
+export const practicePage = () => `https://thedappled.com/testing/parallel-runs/lab?a=${process.env.Parallel_TOKEN}`;

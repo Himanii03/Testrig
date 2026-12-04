@@ -4,7 +4,7 @@ import { test, expect } from '@playwright/test';
 
 test.describe('annotations practice page', { tag: '@practice' }, () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto(`/testing/annotations/lab?a=${process.env.Assiment_token}`);
+    await page.goto(`https://thedappled.com/testing/annotations/lab?a=${process.env.Assiment_token}`);
   });
 
   test('SAVE10 takes 10% off', {
