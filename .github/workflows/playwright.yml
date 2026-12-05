@@ -23,6 +23,8 @@ jobs:
         CI: true
         BASE_URL: ${{ vars.BASE_URL }}
         ASSIGNMENT_TOKEN: ${{ secrets.ASSIGNMENT_TOKEN }}
+        Annotation_Token: ${{ secrets.ASSIGNMENT_TOKEN }}
+        Advancedannotation_Token: ${{ secrets.ADVANCEDANNOTATION_TOKEN }}
         DEMO_EMAIL: ${{ secrets.DEMO_EMAIL }}
         DEMO_PASSWORD: ${{ secrets.DEMO_PASSWORD }}
     - uses: actions/upload-artifact@v4

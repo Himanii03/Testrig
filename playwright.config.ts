@@ -4,11 +4,12 @@ import 'dotenv/config';
 import dotenv from 'dotenv';
 import path from 'path';
 
+
 dotenv.config({
   path: path.resolve(__dirname, '.env'),
 });
 
-export default defineConfig({
+export default defineConfig<{ currency: string; person: string }>({
   testDir: './tests',
   testMatch: ['**/*.spec.ts'],
   fullyParallel: true,
@@ -26,30 +27,30 @@ export default defineConfig({
   reporter: 'html',
 
   use: {
-    baseURL: process.env.BASE_URL,
+    baseURL: process.env.BASE_URL || 'https://thedappled.com',
     actionTimeout: 10_000,
     navigationTimeout: 30_000,
     trace: 'on-first-retry',
   },
 
   projects: [
-    // {
-    //   name: 'setup',
-    //   testMatch: /global\.setup\.ts/,
-    //   teardown: 'cleanup',
-    // },
-    // {
-    //   name: 'cleanup',
-    //   testMatch: /global\.teardown\.ts/,
-    // },
-    // {
-    //   name: 'chromium',
-    //   use: {
-    //     ...devices['Desktop Chrome'],
-    //     storageState: 'playwright/.auth/user.json',
-    //   },
-    //   dependencies: ['setup'],
-    // },
+    {
+      name: 'setup',
+      testMatch: /global\.setup\.ts/,
+      teardown: 'cleanup',
+    },
+    {
+      name: 'cleanup',
+      testMatch: /global\.teardown\.ts/,
+    },
+    {
+      name: 'chromium-authenticated',
+      use: {
+        ...devices['Desktop Chrome'],
+        storageState: 'playwright/.auth/user.json',
+      },
+      dependencies: ['setup'],
+    },
     {
       name: 'chromium',
       use: {
