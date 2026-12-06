@@ -87,6 +87,9 @@ jobs:
         Timeout_TOKEN: ${{ secrets.TIMEOUT_TOKEN }}
         Global_TOKEN: ${{ secrets.GLOBAL_TOKEN }}
 
+    - name: Run Playwright Tests
+      continue-on-error: true
+      run: npx playwright test --project=chromium --project=firefox --project=webkit
     
     - name: Run All Playwright tests
       if: ${{ !cancelled() }}
