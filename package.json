@@ -3,7 +3,16 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+    "scripts": {
+      "test": "npx playwright test --headed",
+      "test:charts": "npx playwright test --headed --grep '@charts'",
+      "test:settings": "npx playwright test --headed --grep '@settings'",
+      "test:reports": "npx playwright test --headed --grep '@reports'",
+      "test:advanced": "npx playwright test --headed  --grep '@apps/advanced'",
+      "test:fast": "npx playwright test --headed --grep '@fast'",
+      "test:slow": "npx playwright test --headed --grep '@slow'"
+    },
+
   "keywords": [],
   "author": "",
   "license": "ISC",
