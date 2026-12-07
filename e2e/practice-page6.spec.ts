@@ -1,6 +1,6 @@
 
 // // assignment 6
-import { test, expect } from '../fixtures';
+import { test, expect } from '../fixtures/index';
 test('sign up with the worker account', async ({ page, account }) => {
     await page.getByTestId('signup-email').fill(account.email);
     await page.getByTestId('signup-submit').click();

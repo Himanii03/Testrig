@@ -9,8 +9,9 @@ dotenv.config({
   path: path.resolve(__dirname, '.env'),
 });
 
+
 export default defineConfig<{ currency: string; person: string }>({
-  testDir: './tests',
+  testDir: './e2e',
   testMatch: ['**/*.spec.ts'],
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
