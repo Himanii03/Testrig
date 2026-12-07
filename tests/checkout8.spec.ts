@@ -8,12 +8,12 @@ test.describe('checkout', () => {
       await page.goto(practicePage());
       await expect(page.getByTestId('checkout-cart')).toHaveText('Ready');
     });
-    test('payment goes through', async ({ page }) => {   // fails: the service is down
+    test('payment goes through', async ({ page }) => {   // fail
       await page.goto(practicePage());
       await page.getByTestId('checkout-pay').click();
       await expect(page.getByTestId('checkout-payment')).toHaveText('Paid');
     });
-    test('order is confirmed', async ({ page }) => {      // skipped after the failure
+    test('order is confirmed', async ({ page }) => {      // skip
       await page.goto(practicePage());
       await expect(page.getByTestId('checkout-confirm')).toHaveText('Confirmed');
     });
