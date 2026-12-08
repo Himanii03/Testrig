@@ -12,4 +12,4 @@ teardown('sign out', async ({ browser }) => {
   await globalSetup.signOut();
 
   await page.close();
-});
+}); 

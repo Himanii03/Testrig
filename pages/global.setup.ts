@@ -25,4 +25,4 @@ export class GlobalSetup {
   async signOut() {
     await this.page.getByTestId('member-sign-out').click();
   }
-}
+} 

@@ -4,11 +4,9 @@ import 'dotenv/config';
 import dotenv from 'dotenv';
 import path from 'path';
 
-
 dotenv.config({
   path: path.resolve(__dirname, '.env'),
 });
-
 
 export default defineConfig<{ currency: string; person: string }>({
   testDir: './e2e',
@@ -35,47 +33,64 @@ export default defineConfig<{ currency: string; person: string }>({
   },
 
   projects: [
+    
     {
       name: 'setup',
-      testMatch: /global\.setup\.ts/,
+      testDir: './utils',
+      testMatch: '**/global.setup.ts',
       teardown: 'cleanup',
     },
+
+
     {
       name: 'cleanup',
-      testMatch: /global\.teardown\.ts/,
+      testDir: './utils',
+      testMatch: '**/global.teardown.ts',
     },
+
+    
     {
       name: 'chromium-authenticated',
+      testDir: './e2e',
+      testMatch: '**/members.spec.ts',
       use: {
         ...devices['Desktop Chrome'],
         storageState: 'playwright/.auth/user.json',
       },
       dependencies: ['setup'],
     },
+
+    
     {
       name: 'chromium',
+      testIgnore: '**/members.spec.ts',
       use: {
         ...devices['Desktop Chrome'],
       },
     },
     {
       name: 'firefox',
+      testIgnore: '**/members.spec.ts',
       use: {
         ...devices['Desktop Firefox'],
       },
     },
     {
       name: 'webkit',
+      testIgnore: '**/members.spec.ts',
       use: {
         ...devices['Desktop Safari'],
       },
     },
     {
       name: 'mobile',
+      testIgnore: '**/members.spec.ts',
       use: {
         ...devices['Pixel 7'],
       },
     },
+
+   
     {
       name: 'usd',
       use: {
