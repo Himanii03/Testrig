@@ -15,7 +15,7 @@ export default defineConfig<{ currency: string; person: string }>({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   workers: process.env.CI ? 2 : undefined,
-  maxFailures: 3,
+  maxFailures: 0,
   timeout: 30_000,
   globalTimeout: 10 * 60_000,
 
