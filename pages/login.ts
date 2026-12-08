@@ -1,19 +1,25 @@
 import type { Page } from '@playwright/test';
-
+import { practicePages } from './practicePage';
 export class EnvLogin {
-  constructor(private page: Page) {}
+  emailInput;
+  passwordInput;
+  submitButton;
+  success;
+
+  constructor(private page: Page) {
+    this.emailInput = this.page.getByTestId('env-email');
+    this.passwordInput = this.page.getByTestId('env-password');
+    this.submitButton = this.page.getByTestId('env-submit');
+    this.success = this.page.getByTestId('env-success');
+  }
 
   async open() {
-    await this.page.goto(`/testing/framework-setup/login?a=${process.env.ASSIGNMENT_TOKEN}`);
+    await this.page.goto(practicePages.Login());
   }
 
   async signIn() {
-    await this.page.getByTestId('env-email').fill(process.env.DEMO_EMAIL!);
-    await this.page.getByTestId('env-password').fill(process.env.DEMO_PASSWORD!);
-    await this.page.getByTestId('env-submit').click();
+    await this.emailInput.fill(process.env.DEMO_EMAIL!);
+    await this.passwordInput.fill(process.env.DEMO_PASSWORD!);
+    await this.submitButton.click();
   }
-
-  get success() {
-    return this.page.getByTestId('env-success');
-  }
-}
+} 

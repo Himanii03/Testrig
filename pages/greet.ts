@@ -2,13 +2,13 @@ import type { Page } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class Greet {
-  constructor(private page: Page) {}
+  greeting;
+
+  constructor(private page: Page) {
+    this.greeting = this.page.getByTestId('greeting');
+  }
 
   async open(name: string) {
     await this.page.goto(practicePages.parameterize(`&name=${name}`));
   }
-
-  get greeting() {
-    return this.page.getByTestId('greeting');
-  }
-}
+} 

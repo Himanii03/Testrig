@@ -1,9 +1,9 @@
 import type { Page } from '@playwright/test';
 
 export class Chat {
-  constructor(private page: Page) {}
+  chatWelcome;
 
-  get chatWelcome() {
-    return this.page.getByTestId('chat-welcome');
+  constructor(private page: Page) {
+    this.chatWelcome = this.page.getByTestId('chat-welcome');
   }
-}
+} 

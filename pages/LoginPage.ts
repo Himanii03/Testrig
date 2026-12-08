@@ -1,21 +1,25 @@
 
 import type { Page } from '@playwright/test';
-
+import { practicePages } from './practicePage';
 export class LoginPage {
-  constructor(private page: Page) {}
+  emailInput;
+  passwordInput;
+  signinButton;
+
+  constructor(private page: Page) {
+    this.emailInput = this.page.getByTestId('shop-email');
+    this.passwordInput = this.page.getByTestId('shop-password');
+    this.signinButton = this.page.getByTestId('shop-signin');
+  }
 
   async open() {
-    await this.page.goto(`/testing/page-objects/shop?a=${process.env.pageobject_Token}`);
+    await this.page.goto(practicePages.objectPage());
   }
 
   async signIn(email: string, password: string) {
-    const emailInput = this.page.getByTestId('shop-email');
-    const passwordInput = this.page.getByTestId('shop-password');
-    const signinButton = this.page.getByTestId('shop-signin');
-
-    await emailInput.fill(email);
-    await passwordInput.fill(password);
-    await signinButton.click();
+    await this.emailInput.fill(email);
+    await this.passwordInput.fill(password);
+    await this.signinButton.click();
   }
 
   async login() {
@@ -26,3 +30,4 @@ export class LoginPage {
     );
   }
 }
+ 

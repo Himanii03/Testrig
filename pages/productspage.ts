@@ -1,12 +1,16 @@
 
 import type { Page } from '@playwright/test';
-
+import { practicePages } from './practicePage';
 export class ProductsPage {
-  constructor(private page: Page) {}
+  cartLink;
+
+  constructor(private page: Page) {
+    this.cartLink = this.page.getByTestId('cart-link');
+  }
 
   async open() {
     await this.page.goto(
-      `/testing/page-objects/shop?a=${process.env.pageobject_Token}`
+      practicePages.objectPage()
     );
   }
 
@@ -15,6 +19,6 @@ export class ProductsPage {
   }
 
   async openCart() {
-    await this.page.getByTestId('cart-link').click();
+    await this.cartLink.click();
   }
-}
+} 

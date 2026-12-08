@@ -1,34 +1,38 @@
 import type { Page } from '@playwright/test';
-
+import { practicePages } from './practicePage';
 export class PracticePage {
-  constructor(private page: Page) {}
+  couponInput;
+  couponApply;
+  exportButton;
+  copyButton;
+  orderTotal;
+  exportStatus;
+  copyStatus; 
 
   async open() {
-    await this.page.goto(`/testing/annotations/lab?a=${process.env.Annotation_Token}`);
+    await this.page.goto(practicePages.annotationPage());
   }
 
+  constructor(private page: Page) {
+    this.couponInput = this.page.getByTestId('coupon-input');
+    this.couponApply = this.page.getByTestId('coupon-apply');
+    this.exportButton = this.page.getByTestId('export-button');
+    this.copyButton = this.page.getByTestId('copy-link');
+    this.orderTotal = this.page.getByTestId('order-total');
+    this.exportStatus = this.page.getByTestId('export-status');
+    this.copyStatus = this.page.getByTestId('copy-status');
+  }
+ 
   async applyCoupon() {
-    await this.page.getByTestId('coupon-input').fill('SAVE10');
-    await this.page.getByTestId('coupon-apply').click();
+    await this.couponInput.fill('SAVE10');
+    await this.couponApply.click();
   }
 
   async exportCSV() {
-    await this.page.getByTestId('export-button').click();
+    await this.exportButton.click();
   }
 
   async copyLink() {
-    await this.page.getByTestId('copy-link').click();
-  }
-
-  get orderTotal() {
-    return this.page.getByTestId('order-total');
-  }
-
-  get exportStatus() {
-    return this.page.getByTestId('export-status');
-  }
-
-  get copyStatus() {
-    return this.page.getByTestId('copy-status');
+    await this.copyButton.click();
   }
 }

@@ -2,21 +2,15 @@
 import type { Page } from '@playwright/test';
 
 export class AdvanceFixture {
-  constructor(private page: Page) {}
+  signupEmail;
+  signupSubmit;
+  signedInAs;
+  storeCurrency;
 
-  get signupEmail() {
-    return this.page.getByTestId('signup-email');
+  constructor(private page: Page) {
+    this.signupEmail = this.page.getByTestId('signup-email');
+    this.signupSubmit = this.page.getByTestId('signup-submit');
+    this.signedInAs = this.page.getByTestId('signed-in-as');
+    this.storeCurrency = this.page.getByTestId('store-currency');
   }
-
-  get signupSubmit() {
-    return this.page.getByTestId('signup-submit');
-  }
-
-  get signedInAs() {
-    return this.page.getByTestId('signed-in-as');
-  }
-
-  get storeCurrency() {
-    return this.page.getByTestId('store-currency');
-  }
-}
+} 

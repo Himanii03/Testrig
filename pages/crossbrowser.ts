@@ -5,6 +5,6 @@ export class CrossBrowser {
   constructor(private page: Page) {}
 
   async open() {
-    await this.page.goto(practicePages.LoginPage());
+    await this.page.goto(practicePages.CrossBrowser());
   }
-}
+} 

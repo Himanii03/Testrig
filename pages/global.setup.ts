@@ -2,27 +2,33 @@ import type { Page } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class GlobalSetup {
-  constructor(private page: Page) {}
+  userNameInput;
+  passwordInput;
+  signInButton;
+  memberStatus;
+  sessionSource;
+  signOutButton;
 
+  constructor(private page: Page) {
+    this.userNameInput = this.page.getByLabel('User Name');
+    this.passwordInput = this.page.getByLabel('Password');
+    this.signInButton = this.page.getByTestId('member-sign-in');
+    this.memberStatus = this.page.getByTestId('member-status');
+    this.sessionSource = this.page.getByTestId('session-source');
+    this.signOutButton = this.page.getByTestId('member-sign-out');
+  }
+ 
   async open() {
     await this.page.goto(practicePages.globalSetup());
   }
 
   async signIn() {
-    await this.page.getByLabel('User Name').fill('tester');
-    await this.page.getByLabel('Password').fill('playwright');
-    await this.page.getByTestId('member-sign-in').click();
-  }
-
-  get memberStatus() {
-    return this.page.getByTestId('member-status');
-  }
-
-  get sessionSource() {
-    return this.page.getByTestId('session-source');
+    await this.userNameInput.fill('tester');
+    await this.passwordInput.fill('playwright');
+    await this.signInButton.click();
   }
 
   async signOut() {
-    await this.page.getByTestId('member-sign-out').click();
+    await this.signOutButton.click();
   }
 } 

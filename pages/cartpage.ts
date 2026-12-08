@@ -1,24 +1,29 @@
 
 import type { Page } from '@playwright/test';
-
+import { practicePages } from './practicePage';
 export class CartPage {
-  constructor(private page: Page) {}
+  cartButton;
+  placeOrderButton;
+  confirmation;
+
+  constructor(private page: Page) {
+    this.cartButton = this.page.getByText('Cart · 2');
+    this.placeOrderButton = this.page.getByRole('button', { name: /place order/i });
+    this.confirmation = this.page.getByTestId('order-confirmation');
+  }
 
   async open() {
     await this.page.goto(
-      `/testing/page-objects/shop?a=${process.env.pageobject_Token}`
+      practicePages.objectPage()
     );
   }
 
   async opencart() {
-    await this.page.getByText('Cart · 2').click();
+    await this.cartButton.click();
   }
 
   async order() {
-    await this.page.getByRole('button', { name: /place order/i }).click();
-  }
-
-  get confirmation() {
-    return this.page.getByTestId('order-confirmation');
+    await this.placeOrderButton.click();
   }
 }
+ 

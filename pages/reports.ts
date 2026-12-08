@@ -17,4 +17,4 @@ export class Reports {
     await expect(
       this.page.getByTestId(`report-${name}-status`)).toHaveText('Ready');
   }
-}
+} 

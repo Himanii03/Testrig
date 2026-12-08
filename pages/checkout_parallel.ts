@@ -2,26 +2,24 @@ import { expect, type Page } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class Checkout {
-  constructor(private page: Page) {}
+  checkoutCart;
+  checkoutPayment;
+  checkoutConfirm;
+  checkoutPay;
+
+  constructor(private page: Page) {
+    this.checkoutCart = this.page.getByTestId('checkout-cart');
+    this.checkoutPayment = this.page.getByTestId('checkout-payment');
+    this.checkoutConfirm = this.page.getByTestId('checkout-confirm');
+    this.checkoutPay = this.page.getByTestId('checkout-pay');
+  }
 
   async open() {
     await this.page.goto(practicePages.parallel());
   }
 
-  get checkoutCart() {
-    return this.page.getByTestId('checkout-cart');
-  }
-
   async pay() {
     await expect(this.checkoutCart).toHaveText('Ready');
-    await this.page.getByTestId('checkout-pay').click();
+    await this.checkoutPay.click();
   }
-
-  get checkoutPayment() {
-    return this.page.getByTestId('checkout-payment');
-  }
-
-  get checkoutConfirm() {
-    return this.page.getByTestId('checkout-confirm');
-  }
-}
+} 

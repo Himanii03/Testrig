@@ -2,18 +2,22 @@ import type { Page } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class Orders {
-  constructor(private page: Page) {}
+  orderIdInput;
+  orderCreateButton;
+  orderResult;
+
+  constructor(private page: Page) {
+    this.orderIdInput = this.page.getByTestId('order-id');
+    this.orderCreateButton = this.page.getByTestId('order-create');
+    this.orderResult = this.page.getByTestId('order-result');
+  }
 
   async open() {
     await this.page.goto(practicePages.parallel());
   }
 
   async createOrder(id: string) {
-    await this.page.getByTestId('order-id').fill(id);
-    await this.page.getByTestId('order-create').click();
+    await this.orderIdInput.fill(id);
+    await this.orderCreateButton.click();
   }
-
-  get orderResult() {
-    return this.page.getByTestId('order-result');
-  }
-}
+} 

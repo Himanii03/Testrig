@@ -1,7 +1,8 @@
 
+
 export const practicePages = {
     
-    LoginPage :()=>
+    CrossBrowser :()=>
         `/testing/cross-browser/shop?a=${process.env.Crossbrowser_TOKEN}`,
 
     parallel: () =>
@@ -18,4 +19,15 @@ export const practicePages = {
 
     advancedAnnotation: () =>
          `/testing/annotations-advanced/lab?a=${process.env.Advancedannotation_Token}`,    
-};
+    
+    Login :()=>
+       `/testing/framework-setup/login?a=${process.env.ASSIGNMENT_TOKEN}`,
+    
+    objectPage:()=>
+         `/testing/page-objects/shop?a=${process.env.pageobject_Token}`,
+
+     annotationPage :()=>
+        `/testing/annotations/lab?a=${process.env.Annotation_Token}`,
+
+
+}; 
