@@ -1,5 +1,4 @@
 //assignment 6
-
 import { test as base } from '@playwright/test';
 
 export const authTest = base.extend<{ account: { email: string } }, { workerAccount: { email: string } }>({

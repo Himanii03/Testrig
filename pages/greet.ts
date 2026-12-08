@@ -1,8 +1,8 @@
-import type { Page } from '@playwright/test';
+import type { Page ,Locator  } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class Greet {
-  greeting;
+  greeting:Locator ;
 
   constructor(private page: Page) {
     this.greeting = this.page.getByTestId('greeting');

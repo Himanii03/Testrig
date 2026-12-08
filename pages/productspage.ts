@@ -1,8 +1,7 @@
-
-import type { Page } from '@playwright/test';
+import type { Page,Locator  } from '@playwright/test';
 import { practicePages } from './practicePage';
 export class ProductsPage {
-  cartLink;
+  cartLink:Locator ;
 
   constructor(private page: Page) {
     this.cartLink = this.page.getByTestId('cart-link');

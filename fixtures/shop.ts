@@ -1,6 +1,4 @@
 // assignment 6
-
-
 import { test as base } from '@playwright/test';
 
 export const shopTest = base.extend<{ currency: string; saveLogs: void }, { forEachWorker: void }>({

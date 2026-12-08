@@ -1,4 +1,3 @@
-
 import { test, expect } from '../fixtures/globalsetup_fixture';
 
 test('opens the account already signed in', async ({ globalSetup }) => {

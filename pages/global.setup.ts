@@ -1,13 +1,13 @@
-import type { Page } from '@playwright/test';
+import type { Page ,Locator } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class GlobalSetup {
-  userNameInput;
-  passwordInput;
-  signInButton;
-  memberStatus;
-  sessionSource;
-  signOutButton;
+  userNameInput:Locator ;
+  passwordInput:Locator ;
+  signInButton:Locator ;
+  memberStatus:Locator ;
+  sessionSource:Locator ;
+  signOutButton:Locator ;
 
   constructor(private page: Page) {
     this.userNameInput = this.page.getByLabel('User Name');

@@ -1,10 +1,9 @@
-
-import type { Page } from '@playwright/test';
+import type { Page,Locator  } from '@playwright/test';
 import { practicePages } from './practicePage';
 export class CartPage {
-  cartButton;
-  placeOrderButton;
-  confirmation;
+  cartButton:Locator ;
+  placeOrderButton:Locator ;
+  confirmation:Locator ;
 
   constructor(private page: Page) {
     this.cartButton = this.page.getByText('Cart · 2');

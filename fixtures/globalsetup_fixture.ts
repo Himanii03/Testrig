@@ -1,5 +1,4 @@
 import { test as pageTest, expect } from '@playwright/test';
-
 import { GlobalSetup } from '../pages/global.setup';
 
 export const test = pageTest.extend<{

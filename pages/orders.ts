@@ -1,10 +1,10 @@
-import type { Page } from '@playwright/test';
+import type { Page ,Locator } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class Orders {
-  orderIdInput;
-  orderCreateButton;
-  orderResult;
+  orderIdInput:Locator ;
+  orderCreateButton:Locator ;
+  orderResult:Locator ;
 
   constructor(private page: Page) {
     this.orderIdInput = this.page.getByTestId('order-id');

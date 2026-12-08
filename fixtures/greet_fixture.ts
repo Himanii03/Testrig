@@ -1,5 +1,4 @@
 import { test as pageTest, expect } from '@playwright/test';
-
 import { Greet } from '../pages/greet';
 
 export const test = pageTest.extend<{

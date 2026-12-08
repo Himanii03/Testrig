@@ -1,12 +1,12 @@
-import type { Page } from '@playwright/test';
+import type { Page ,Locator  } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class Timeout {
-  signInButton;
-  buildReportButton;
-  exportCsvButton;
-  reportStatus;
-  exportStatus;
+  signInButton:Locator ;
+  buildReportButton:Locator ;
+  exportCsvButton:Locator ;
+  reportStatus:Locator ;
+  exportStatus:Locator ;
 
   constructor(private page: Page) {
     this.signInButton = this.page.getByTestId('sign-in');

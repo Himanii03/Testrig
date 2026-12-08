@@ -1,10 +1,10 @@
-import type { Page } from '@playwright/test';
+import type { Page,Locator  } from '@playwright/test';
 import { practicePages } from './practicePage';
 export class EnvLogin {
-  emailInput;
-  passwordInput;
-  submitButton;
-  success;
+  emailInput:Locator ;
+  passwordInput:Locator ;
+  submitButton:Locator ;
+  success:Locator ;
 
   constructor(private page: Page) {
     this.emailInput = this.page.getByTestId('env-email');

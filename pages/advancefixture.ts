@@ -1,11 +1,10 @@
-
-import type { Page } from '@playwright/test';
+import type { Page, Locator  } from '@playwright/test';
 
 export class AdvanceFixture {
-  signupEmail;
-  signupSubmit;
-  signedInAs;
-  storeCurrency;
+  signupEmail:Locator ;
+  signupSubmit:Locator ;
+  signedInAs:Locator ;
+  storeCurrency:Locator ;
 
   constructor(private page: Page) {
     this.signupEmail = this.page.getByTestId('signup-email');

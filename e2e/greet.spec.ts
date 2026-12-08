@@ -1,4 +1,3 @@
-
 import { test, expect } from '../fixtures/greet_fixture';
 import { people } from '../test_data/people';
 

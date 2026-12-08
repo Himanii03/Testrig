@@ -1,5 +1,4 @@
 import { test as pageTest, expect } from '@playwright/test';
-
 import { PracticePage } from '../pages/annotationPage';
 
 export const test = pageTest.extend<{

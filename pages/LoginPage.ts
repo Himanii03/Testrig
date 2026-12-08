@@ -1,10 +1,9 @@
-
-import type { Page } from '@playwright/test';
+import type { Page,Locator  } from '@playwright/test';
 import { practicePages } from './practicePage';
 export class LoginPage {
-  emailInput;
-  passwordInput;
-  signinButton;
+  emailInput :Locator ;
+  passwordInput:Locator ;
+  signinButton:Locator ;
 
   constructor(private page: Page) {
     this.emailInput = this.page.getByTestId('shop-email');

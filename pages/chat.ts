@@ -1,7 +1,7 @@
-import type { Page } from '@playwright/test';
+import type { Page,Locator  } from '@playwright/test';
 
 export class Chat {
-  chatWelcome;
+  chatWelcome:Locator ;
 
   constructor(private page: Page) {
     this.chatWelcome = this.page.getByTestId('chat-welcome');

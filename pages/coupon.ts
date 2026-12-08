@@ -1,10 +1,10 @@
-import type { Page } from '@playwright/test';
+import type { Page ,Locator } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class Coupon {
-  couponCode;
-  couponApply;
-  couponResult;
+  couponCode:Locator ;
+  couponApply:Locator ;
+  couponResult:Locator ;
 
   constructor(private page: Page) {
     this.couponCode = this.page.getByTestId('coupon-code');

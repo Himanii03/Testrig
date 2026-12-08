@@ -1,13 +1,13 @@
-import type { Page } from '@playwright/test';
+import type { Page,Locator  } from '@playwright/test';
 import { practicePages } from './practicePage';
 export class PracticePage {
-  couponInput;
-  couponApply;
-  exportButton;
-  copyButton;
-  orderTotal;
-  exportStatus;
-  copyStatus; 
+  couponInput:Locator ;
+  couponApply:Locator ;
+  exportButton:Locator ;
+  copyButton:Locator ;
+  orderTotal:Locator ;
+  exportStatus:Locator ;
+  copyStatus:Locator ; 
 
   async open() {
     await this.page.goto(practicePages.annotationPage());

@@ -1,4 +1,3 @@
-
 import { test, expect } from '../fixtures/fixture';
 
 test('checks out two products', async ({ loginPage, productsPage, cartPage }) => {

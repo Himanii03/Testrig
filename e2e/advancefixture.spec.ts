@@ -1,12 +1,10 @@
-
 // // assignment 6
-
 import { test, expect } from '../fixtures/index';
 import { AdvanceFixture } from '../pages/advancefixture';
 
 test('sign up with the worker account', async ({ page, account }) => {
   const advanceFixture = new AdvanceFixture(page);
-
+ 
   const signupEmail = advanceFixture.signupEmail;
   const signupSubmit = advanceFixture.signupSubmit;
   const signedInAs = advanceFixture.signedInAs;

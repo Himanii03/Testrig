@@ -1,11 +1,11 @@
-import { expect, type Page } from '@playwright/test';
+import { expect, type Page,Locator  } from '@playwright/test';
 import { practicePages } from './practicePage';
 
 export class Checkout {
-  checkoutCart;
-  checkoutPayment;
-  checkoutConfirm;
-  checkoutPay;
+  checkoutCart:Locator ;
+  checkoutPayment:Locator ;
+  checkoutConfirm:Locator ;
+  checkoutPay:Locator ;
 
   constructor(private page: Page) {
     this.checkoutCart = this.page.getByTestId('checkout-cart');
