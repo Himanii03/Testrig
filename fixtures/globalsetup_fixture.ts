@@ -1,5 +1,5 @@
 import { test as pageTest, expect } from '@playwright/test';
-import { GlobalSetup } from '../pages/global.setup';
+import { GlobalSetup } from '../pages/globalsetup';
 
 export const test = pageTest.extend<{
   globalSetup: GlobalSetup;

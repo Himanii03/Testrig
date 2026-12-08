@@ -1,5 +1,5 @@
 import { test as teardown } from '@playwright/test';
-import { GlobalSetup } from '../pages/global.setup';
+import { GlobalSetup } from '../pages/globalsetup';
 
 teardown('sign out', async ({ browser }) => {
   const page = await browser.newPage({
