@@ -23,4 +23,4 @@ export const shopTest = base.extend<{ currency: string; saveLogs: void }, { forE
     
     await use();
   }, { scope: 'worker', auto: true, title: 'worker setup' }],
-});
+});  

@@ -17,9 +17,5 @@ export const practicePages = {
         `/testing/global-setup/lab?a=${process.env.Global_TOKEN}${q}`,
 
     advancedAnnotation: () =>
-         `/testing/annotations-advanced/lab?a=${process.env.Advancedannotation_Token}`,
-
-
-
-    
+         `/testing/annotations-advanced/lab?a=${process.env.Advancedannotation_Token}`,    
 };

@@ -1,6 +1,6 @@
 
 import { test, expect } from '../fixtures/greet_fixture';
-import { people } from '../utils/people';
+import { people } from '../test_data/people';
 
 
 for (const { name, expected } of people) {

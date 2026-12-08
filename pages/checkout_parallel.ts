@@ -1,5 +1,5 @@
 import { expect, type Page } from '@playwright/test';
-import { practicePages } from '../utils/practicePage.utils';
+import { practicePages } from './practicePage';
 
 export class Checkout {
   constructor(private page: Page) {}

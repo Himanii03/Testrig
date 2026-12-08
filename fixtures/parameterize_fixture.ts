@@ -1,6 +1,6 @@
 import { test as pageTest, expect } from '@playwright/test';
 
-import { practicePages } from '../utils/practicePage.utils';
+import { practicePages } from '../pages/practicePage';
 import { Chat } from '../pages/chat';
 
 export const test = pageTest.extend<{

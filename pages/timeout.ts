@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test';
-import { practicePages } from '../utils/practicePage.utils';
+import { practicePages } from './practicePage';
 
 export class Timeout {
   constructor(private page: Page) {}
