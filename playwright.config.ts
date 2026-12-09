@@ -25,7 +25,6 @@ export default defineConfig<{ currency: string; person: string }>({
 
   reporter: [
     ['list'],
-    ['html', { outputFolder: 'playwright-report', open: 'never' }],
     [
       'allure-playwright',
       {
