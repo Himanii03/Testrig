@@ -23,9 +23,14 @@ export default defineConfig<{ currency: string; person: string }>({
     timeout: 5_000,
   },
 
-  // reporter: 'html',
-  reporter: [['list'],['allure-playwright',
-      {resultsDir: 'allure-results',},
+  reporter: [
+    ['list'],
+    ['html', { outputFolder: 'playwright-report', open: 'never' }],
+    [
+      'allure-playwright',
+      {
+        resultsDir: 'allure-results',
+      },
     ],
   ],
 
