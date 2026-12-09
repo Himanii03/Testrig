@@ -1,3 +1,4 @@
+
 name: Playwright Tests
 
 on:
@@ -38,16 +39,15 @@ jobs:
 
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps chromium firefox webkit
-        
-        
+
         #.........
+
       - name: Run Advanced tests
         run: npx playwright test e2e/advancedannotation.spec.ts --project=chromium --project=firefox --project=webkit
         env:
           CI: true
           BASE_URL: ${{ vars.BASE_URL }}
           Advancedannotation_Token: ${{ secrets.ADVANCEDANNOTATION_TOKEN }}
-  
 
       - name: Run All Playwright tests
         continue-on-error: true
@@ -72,11 +72,45 @@ jobs:
           Timeout_TOKEN: ${{ secrets.TIMEOUT_TOKEN }}
           Global_TOKEN: ${{ secrets.GLOBAL_TOKEN }}
 
+    
       - name: Upload Playwright Report
         uses: actions/upload-artifact@v4
-        if: always() 
+        if: always()
         with:
           name: playwright-report
           path: playwright-report/
-          if-no-files-found: error 
+          if-no-files-found: error
           retention-days: 30
+
+
+#.........      
+      - name: Install Allure CLI
+        if: always()
+        run: npm install -g allure-commandline
+
+      
+      - name: Generate Allure Report
+        if: always()
+        run: allure generate allure-results --clean -o allure-report
+
+    
+      - name: Upload Allure Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Playwright-Automation-Allure-Report
+          path: allure-report/
+          if-no-files-found: warn
+          retention-days: 30
+
+     
+      - name: Upload Allure Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results
+          path: allure-results/
+          if-no-files-found: warn
+          retention-days: 30
+
+
