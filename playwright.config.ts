@@ -22,7 +22,7 @@ export default defineConfig<{ currency: string; person: string }>({
   expect: {
     timeout: 5_000,
   },
-  reporter: [['list'], ['html'],['allure-playwright']],
+  reporter: [['list'], ['allure-playwright']],
  
 
   use: {
