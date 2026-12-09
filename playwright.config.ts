@@ -22,17 +22,8 @@ export default defineConfig<{ currency: string; person: string }>({
   expect: {
     timeout: 5_000,
   },
-  reporter: [['list'], ['allure-playwright']]
-  // reporter: [
-  //   ['list'],
-  //   ['html', { outputFolder: 'playwright-report', open: 'never' }],
-  //   [
-  //     'allure-playwright',
-  //     {
-  //       resultsDir: 'allure-results',
-  //     },
-  //   ],
-  // ],
+  reporter: [['list'], ['html'],['allure-playwright']],
+ 
 
   use: {
     baseURL: process.env.BASE_URL || 'https://thedappled.com',
