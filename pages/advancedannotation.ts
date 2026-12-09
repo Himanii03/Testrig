@@ -1,12 +1,12 @@
 import type { Page, Locator } from '@playwright/test';
-import { practicePages } from './practicePage';
+import { practicePages } from './practice_page';
 
 export class AdvancedAnnotation {
 chartBar: Locator;
 settingEmail: Locator;
 reportDaily: Locator;
 reportYear: Locator;
-
+ 
 constructor(private page: Page) {
   this.chartBar = this.page.getByTestId('chart-bar');
   this.settingEmail = this.page.getByTestId('setting-email');

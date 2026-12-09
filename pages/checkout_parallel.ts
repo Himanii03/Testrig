@@ -1,5 +1,5 @@
 import { expect, type Page,Locator  } from '@playwright/test';
-import { practicePages } from './practicePage';
+import { practicePages } from './practice_page';
 
 export class Checkout {
   checkoutCart:Locator ;

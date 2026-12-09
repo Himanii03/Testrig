@@ -26,6 +26,7 @@ export const practicePages = {
 
      annotationPage :()=>
         `/testing/annotations/lab?a=${process.env.Annotation_Token}`,
-
+    allure_report:()=>
+        `/testing/allure-reports/lab?a=${process.env.Allure_TOKEN}`,
 
 }; 

@@ -10,7 +10,10 @@
     "test:reports": "npx playwright test --headed --grep '@reports'",
     "test:advanced": "npx playwright test --headed  --grep '@apps/advanced'",
     "test:fast": "npx playwright test --headed --grep '@fast'",
-    "test:slow": "npx playwright test --headed --grep '@slow'"
+    "test:slow": "npx playwright test --headed --grep '@slow'",
+    "test:allure": "npx playwright test --reporter=json,allure-playwright > results.json",
+    "allure:generate": "npx allure generate allure-results --clean -o allure-report",
+    "allure:open": "npx allure open allure-report"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +22,9 @@
   "devDependencies": {
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
+    "allure-commandline": "^2.46.2",
+    "allure-js-commons": "^3.16.0",
+    "allure-playwright": "^3.16.0",
     "typescript": "^7.0.2"
   },
   "dependencies": {

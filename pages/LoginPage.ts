@@ -1,5 +1,5 @@
 import type { Page,Locator  } from '@playwright/test';
-import { practicePages } from './practicePage';
+import { practicePages } from './practice_page';
 export class LoginPage {
   emailInput :Locator ;
   passwordInput:Locator ;

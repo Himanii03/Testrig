@@ -23,7 +23,11 @@ export default defineConfig<{ currency: string; person: string }>({
     timeout: 5_000,
   },
 
-  reporter: 'html',
+  // reporter: 'html',
+  reporter: [['list'],['allure-playwright',
+      {resultsDir: 'allure-results',},
+    ],
+  ],
 
   use: {
     baseURL: process.env.BASE_URL || 'https://thedappled.com',
@@ -33,7 +37,6 @@ export default defineConfig<{ currency: string; person: string }>({
   },
 
   projects: [
-    
     {
       name: 'setup',
       testDir: './utils',
@@ -41,14 +44,12 @@ export default defineConfig<{ currency: string; person: string }>({
       teardown: 'cleanup',
     },
 
-
     {
       name: 'cleanup',
       testDir: './utils',
       testMatch: '**/global.teardown.ts',
     },
 
-    
     {
       name: 'chromium-authenticated',
       testDir: './e2e',
@@ -60,7 +61,6 @@ export default defineConfig<{ currency: string; person: string }>({
       dependencies: ['setup'],
     },
 
-    
     {
       name: 'chromium',
       testIgnore: '**/members.spec.ts',
@@ -90,7 +90,6 @@ export default defineConfig<{ currency: string; person: string }>({
       },
     },
 
-   
     {
       name: 'usd',
       use: {

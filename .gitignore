@@ -8,3 +8,5 @@ node_modules/
 /playwright/.auth/
 .env
 zcodes
+allure-results
+allure-report
