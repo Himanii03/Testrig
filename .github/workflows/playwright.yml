@@ -1,26 +1,25 @@
-
 name: Playwright Tests
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [main, master]
 
   pull_request:
-    branches: [ main, master ]
+    branches: [main, master]
 
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Select Playwright test tag'
+        description: Select Playwright test tag
         required: true
         type: choice
         options:
-          - '@charts'
-          - '@settings'
-          - '@reports'
-          - '@apps/advanced'
-          - '@fast'
-          - '@slow'
+          - "@charts"
+          - "@settings"
+          - "@reports"
+          - "@apps/advanced"
+          - "@fast"
+          - "@slow"
 
 jobs:
   test:
@@ -39,8 +38,6 @@ jobs:
 
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps chromium firefox webkit
-
-        #.........
 
       - name: Run Advanced tests
         run: npx playwright test e2e/advancedannotation.spec.ts --project=chromium --project=firefox --project=webkit
@@ -72,22 +69,15 @@ jobs:
           Timeout_TOKEN: ${{ secrets.TIMEOUT_TOKEN }}
           Global_TOKEN: ${{ secrets.GLOBAL_TOKEN }}
           Allure_TOKEN: ${{ secrets.ALLURE_TOKEN }}
-    
-      
 
-
-
-#.........      
       - name: Install Allure CLI
         if: always()
         run: npm install -g allure-commandline
 
-      
       - name: Generate Allure Report
         if: always()
         run: allure generate allure-results --clean -o allure-report
 
-    
       - name: Upload Allure Report
         if: always()
         uses: actions/upload-artifact@v4
@@ -97,7 +87,6 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
 
-     
       - name: Upload Allure Results
         if: always()
         uses: actions/upload-artifact@v4
@@ -107,12 +96,11 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
 
-        - name: Run Playwright tests
-        run: npx playwright test
-
-      -  uses: actions/upload-artifact@v4
-          if: ${{ !cancelled() }} 
-          with:
-         name: playwright-report
-    path: playwright-report/
-    retention-days: 30
+      - name: Upload Playwright report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/
+          if-no-files-found: warn
+          retention-days: 30
