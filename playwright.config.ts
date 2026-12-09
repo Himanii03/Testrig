@@ -22,12 +22,12 @@ export default defineConfig<{ currency: string; person: string }>({
   expect: {
     timeout: 5_000,
   },
-  // reporter: [
-  //   ['list'],
-  //   ['html', { outputFolder: 'playwright-report', open: 'never' }],
-  //   ['allure-playwright', { resultsDir: 'allure-results' }],
-  // ],
-  reporter: [['list'], ['allure-playwright']],
+  reporter: [
+    ['list'], 
+    ['json', { outputFile: 'results.json' }], 
+    ['allure-playwright']
+  ],
+  // reporter: [['list'], ['allure-playwright']],
  
 
   use: {
