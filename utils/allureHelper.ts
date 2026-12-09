@@ -25,4 +25,4 @@ export class AllureHelper {
     static async attachScreenshot(screenshot: Buffer)
      {await allure.attachment('Checkout Receipt Screenshot',screenshot,{contentType: 'image/png',});
     }
-}
+} 

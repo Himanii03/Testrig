@@ -17,8 +17,7 @@ export class AllureReport {checkoutHeading: Locator;
     async verifyPracticePage() {
         await expect(this.page).toHaveURL(/\/testing\/(annotations|allure-reports)\/lab(?:\?.*)?$/);
     }
-    
-
+     
 
     
     async takeReceiptScreenshot() { return await this.page.screenshot({fullPage: true,});

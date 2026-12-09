@@ -71,7 +71,7 @@ jobs:
           Parameterised_Token: ${{ secrets.PARAMETERISED_TOKEN }}
           Timeout_TOKEN: ${{ secrets.TIMEOUT_TOKEN }}
           Global_TOKEN: ${{ secrets.GLOBAL_TOKEN }}
-
+          Allure_TOKEN: ${{ secrets.ALLURE_TOKEN }}
     
       - name: Upload Playwright Report
         uses: actions/upload-artifact@v4

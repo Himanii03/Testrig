@@ -15,4 +15,4 @@ test('Verify checkout receipt', async ({ allurePage }) => {
             }
         );
     });
-});
+}); 
