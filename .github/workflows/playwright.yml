@@ -1,3 +1,4 @@
+
 name: Playwright Tests
 
 on:
@@ -70,6 +71,8 @@ jobs:
           Global_TOKEN: ${{ secrets.GLOBAL_TOKEN }}
           Allure_TOKEN: ${{ secrets.ALLURE_TOKEN }}
 
+      # Allure configuration starts here
+
       - name: Setup Java
         if: always()
         uses: actions/setup-java@v4
@@ -81,17 +84,17 @@ jobs:
         if: always()
         run: |
           npm install -g allure-commandline
-          allure --version
+          echo "Checking Java version..."
           java -version
+          echo "Checking Allure version..."
+          allure --version
 
       - name: Generate Allure Report
         if: always()
         run: |
-          echo "Checking Allure results..."
-
           mkdir -p allure-results
 
-          echo "Allure result files:"
+          echo "Checking Allure results..."
           find allure-results -type f -print
 
           RESULT_COUNT=$(find allure-results -type f -name '*-result.json' | wc -l)
@@ -104,10 +107,41 @@ jobs:
             if [ -f allure-report/index.html ]; then
               echo "Allure report generated successfully"
             else
-              echo "ERROR: Allure index.html is missing"
+              echo "ERROR: Allure index.html not found"
               exit 1
             fi
           else
             echo "ERROR: No Allure test result files found!"
             exit 1
           fi
+
+      - name: Verify Allure Report Files
+        if: always()
+        run: |
+          echo "Checking Allure report directory..."
+          ls -lah allure-report/ || true
+
+          if [ -f allure-report/index.html ]; then
+            echo "SUCCESS: index.html exists"
+          else
+            echo "ERROR: index.html missing"
+          fi
+
+      - name: Upload Allure Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Playwright-Automation-Allure-Report
+          path: allure-report/
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 6
+
+      - name: Upload Allure Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results
+          path: allure-results/
+          if-no-files-found: warn
+          retention-days: 30
