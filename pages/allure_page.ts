@@ -7,7 +7,7 @@ export class AllureReport {checkoutHeading: Locator;
     constructor(private page: Page) {
         this.checkoutHeading =this.page.getByTestId('heading');
     }
- async open() 
+ async open()  
     { await this.page.goto(practicePages.allure_report());
  
     }

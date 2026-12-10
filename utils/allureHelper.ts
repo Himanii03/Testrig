@@ -25,4 +25,13 @@ export class AllureHelper {
     static async attachScreenshot(screenshot: Buffer)
      {await allure.attachment('Checkout Receipt Screenshot',screenshot,{contentType: 'image/png',});
     }
+    static async attachVideo(videoPath: string) {
+        const video = await fs.readFile(videoPath);
+        await allure.attachment('Test Execution Video',video,{
+                contentType: 'video/webm',
+                fileExtension: 'webm'
+            }
+        );
+    }
+
 } 

@@ -9,10 +9,20 @@ test('Verify checkout receipt', async ({ allurePage }) => {
             await allurePage.verifyPracticePage();
          }
         );
-        await AllureHelper.nestedStep('Complete checkout and verify receipt',async () => {
-                const screenshot =await allurePage.takeReceiptScreenshot();
+        test.afterEach(async ({ allurePage }, testInfo) => {
+            if (testInfo.status === 'failed') {
+                const screenshot = await allurePage.takeReceiptScreenshot();
                 await AllureHelper.attachScreenshot(screenshot);
             }
-        );
-    });
+        
+        });
+        test.afterEach(async ({ page }) => {
+            const video = page.video();
+        
+            if (video) {const videoPath = await video.path();
+                await AllureHelper.attachVideo(videoPath);
+            }
+        });
+
 }); 
+});

@@ -33,6 +33,7 @@ export default defineConfig<{ currency: string; person: string }>({
     actionTimeout: 10_000,
     navigationTimeout: 30_000,
     trace: 'on-first-retry',
+    video: 'on',
   },
 
   projects: [
