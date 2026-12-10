@@ -70,42 +70,44 @@ jobs:
           Global_TOKEN: ${{ secrets.GLOBAL_TOKEN }}
           Allure_TOKEN: ${{ secrets.ALLURE_TOKEN }}
 
-      
+      - name: Setup Java
+        if: always()
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
       - name: Install Allure CLI
         if: always()
         run: |
           npm install -g allure-commandline
+          allure --version
+          java -version
 
       - name: Generate Allure Report
         if: always()
         run: |
+          echo "Checking Allure results..."
+
           mkdir -p allure-results
 
-          echo "Checking Allure results..."
+          echo "Allure result files:"
           find allure-results -type f -print
 
-          if find allure-results -type f -name '*-result.json' | grep -q .; then
+          RESULT_COUNT=$(find allure-results -type f -name '*-result.json' | wc -l)
+
+          echo "Total Allure result files: $RESULT_COUNT"
+
+          if [ "$RESULT_COUNT" -gt 0 ]; then
             allure generate allure-results --clean -o allure-report
-            echo "Allure report generated successfully"
+
+            if [ -f allure-report/index.html ]; then
+              echo "Allure report generated successfully"
+            else
+              echo "ERROR: Allure index.html is missing"
+              exit 1
+            fi
           else
-            echo "No Allure test result files found!"
-            exit 0
+            echo "ERROR: No Allure test result files found!"
+            exit 1
           fi
-
-      - name: Upload Allure Report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: Playwright-Automation-Allure-Report
-          path: allure-report/
-          if-no-files-found: warn
-          retention-days: 30
-
-      - name: Upload Allure Results
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: allure-results
-          path: allure-results/
-          if-no-files-found: warn
-          retention-days: 30
