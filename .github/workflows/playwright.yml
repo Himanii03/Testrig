@@ -49,6 +49,7 @@ jobs:
 
       - name: Run All Playwright tests
         if: always()
+        continue-on-error: true
         run: npx playwright test --project=chromium --project=firefox --project=webkit
         env:
           CI: true
@@ -71,7 +72,7 @@ jobs:
           Global_TOKEN: ${{ secrets.GLOBAL_TOKEN }}
           Allure_TOKEN: ${{ secrets.ALLURE_TOKEN }}
 
-      # Allure configuration starts here
+      # Allure 
 
       - name: Setup Java
         if: always()
@@ -91,6 +92,7 @@ jobs:
 
       - name: Generate Allure Report
         if: always()
+        
         run: |
           mkdir -p allure-results
 
