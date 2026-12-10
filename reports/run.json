@@ -2,12 +2,13 @@
   "config": {
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\Testrig\\Desktop\\Lending wise\\node_modules\\@playwright\\test\\cli.js",
+      "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\node_modules\\@playwright\\test\\cli.js",
       "test",
+      "--project=chromium",
       "--reporter=json"
     ],
-    "configFile": "C:\\Users\\Testrig\\Desktop\\Lending wise\\playwright.config.ts",
-    "rootDir": "C:/Users/Testrig/Desktop/Lending wise/tests",
+    "configFile": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\playwright.config.ts",
+    "rootDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/tests",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": true,
@@ -18,20 +19,20 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 2
+      "actualWorkers": 4
     },
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/Testrig/Desktop/Lending wise/test-results",
+        "outputDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "chromium",
         "name": "chromium",
-        "testDir": "C:/Users/Testrig/Desktop/Lending wise/tests",
+        "testDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
@@ -39,15 +40,15 @@
         "timeout": 30000
       },
       {
-        "outputDir": "C:/Users/Testrig/Desktop/Lending wise/test-results",
+        "outputDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "firefox",
         "name": "firefox",
-        "testDir": "C:/Users/Testrig/Desktop/Lending wise/tests",
+        "testDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
@@ -55,15 +56,15 @@
         "timeout": 30000
       },
       {
-        "outputDir": "C:/Users/Testrig/Desktop/Lending wise/test-results",
+        "outputDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "webkit",
         "name": "webkit",
-        "testDir": "C:/Users/Testrig/Desktop/Lending wise/tests",
+        "testDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
@@ -75,15 +76,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\test-results",
+        "outputDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "name": "chromium",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests",
+        "testDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests",
+        "snapshotDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
@@ -109,82 +110,6 @@
         "dependencies": [],
         "ignoreSnapshots": false,
         "__projectId": "chromium"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "firefox",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "trace": "on-first-retry",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
-          "viewport": {
-            "width": 1280,
-            "height": 720
-          },
-          "screen": {
-            "width": 1920,
-            "height": 1080
-          },
-          "deviceScaleFactor": 1,
-          "isMobile": false,
-          "hasTouch": false,
-          "defaultBrowserType": "firefox"
-        },
-        "dependencies": [],
-        "ignoreSnapshots": false,
-        "__projectId": "firefox"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "webkit",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "trace": "on-first-retry",
-          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
-          "viewport": {
-            "width": 1280,
-            "height": 720
-          },
-          "screen": {
-            "width": 1792,
-            "height": 1120
-          },
-          "deviceScaleFactor": 2,
-          "isMobile": false,
-          "hasTouch": false,
-          "defaultBrowserType": "webkit"
-        },
-        "dependencies": [],
-        "ignoreSnapshots": false,
-        "__projectId": "webkit"
       }
     ],
     "quiet": false,
@@ -202,7 +127,7 @@
     "updateSnapshots": "default",
     "updateSourceMethod": "patch",
     "version": "1.65.1",
-    "workers": 2,
+    "workers": 4,
     "webServer": null
   },
   "suites": [
@@ -230,7 +155,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -244,99 +169,17 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5514,
+                      "duration": 1852,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T08:55:00.511Z",
+                      "startTime": "2026-11-30T09:15:53.357Z",
                       "annotations": [
                         {
                           "type": "serial",
                           "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                            "line": 3,
-                            "column": 6
-                          }
-                        }
-                      ],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [
-                    {
-                      "workerIndex": 4,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 13725,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-30T08:55:21.140Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                            "line": 3,
-                            "column": 6
-                          }
-                        }
-                      ],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [
-                    {
-                      "workerIndex": 6,
-                      "parallelIndex": 1,
-                      "status": "passed",
-                      "duration": 3044,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-30T08:55:59.381Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
+                            "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                             "line": 3,
                             "column": 6
                           }
@@ -364,7 +207,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -378,12 +221,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7566,
+                      "duration": 7391,
                       "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n    at C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts:12:56",
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n    at c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts:12:56",
                         "location": {
-                          "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
+                          "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                           "column": 56,
                           "line": 12
                         },
@@ -392,22 +235,22 @@
                       "errors": [
                         {
                           "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
+                            "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                             "column": 56,
                             "line": 12
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n\n  10 |     await page.goto(lab());\n  11 |     await page.getByTestId('checkout-pay').click();\n> 12 |     await expect(page.getByTestId('checkout-payment')).toHaveText('Paid');\n     |                                                        ^\n  13 |   });\n  14 |   test('order is confirmed', async ({ page }) => {      // skipped after the failure\n  15 |     await page.goto(lab());\n    at C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts:12:56"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n\n  10 |     await page.goto(lab());\n  11 |     await page.getByTestId('checkout-pay').click();\n> 12 |     await expect(page.getByTestId('checkout-payment')).toHaveText('Paid');\n     |                                                        ^\n  13 |   });\n  14 |   test('order is confirmed', async ({ page }) => {      // skipped after the failure\n  15 |     await page.goto(lab());\n    at c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts:12:56"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T08:55:06.437Z",
+                      "startTime": "2026-11-30T09:15:55.578Z",
                       "annotations": [
                         {
                           "type": "serial",
                           "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
+                            "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                             "line": 3,
                             "column": 6
                           }
@@ -417,153 +260,11 @@
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Testrig\\Desktop\\Lending wise\\test-results\\checkout-checkout-payment-goes-through-chromium\\error-context.md"
+                          "path": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\test-results\\checkout-checkout-payment-goes-through-chromium\\error-context.md"
                         }
                       ],
                       "errorLocation": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                        "column": 56,
-                        "line": 12
-                      }
-                    }
-                  ],
-                  "status": "unexpected"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [
-                    {
-                      "workerIndex": 4,
-                      "parallelIndex": 0,
-                      "status": "failed",
-                      "duration": 10417,
-                      "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n    at C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts:12:56",
-                        "location": {
-                          "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                          "column": 56,
-                          "line": 12
-                        },
-                        "snippet": " \u001b[90m 10 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(lab())\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'checkout-pay'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'checkout-payment'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Paid'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m   test(\u001b[32m'order is confirmed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {      \u001b[90m// skipped after the failure\u001b[39m\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(lab())\u001b[33m;\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                            "column": 56,
-                            "line": 12
-                          },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n\n  10 |     await page.goto(lab());\n  11 |     await page.getByTestId('checkout-pay').click();\n> 12 |     await expect(page.getByTestId('checkout-payment')).toHaveText('Paid');\n     |                                                        ^\n  13 |   });\n  14 |   test('order is confirmed', async ({ page }) => {      // skipped after the failure\n  15 |     await page.goto(lab());\n    at C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts:12:56"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-30T08:55:36.581Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                            "line": 3,
-                            "column": 6
-                          }
-                        }
-                      ],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Testrig\\Desktop\\Lending wise\\test-results\\checkout-checkout-payment-goes-through-firefox\\error-context.md"
-                        }
-                      ],
-                      "errorLocation": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                        "column": 56,
-                        "line": 12
-                      }
-                    }
-                  ],
-                  "status": "unexpected"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [
-                    {
-                      "workerIndex": 6,
-                      "parallelIndex": 1,
-                      "status": "failed",
-                      "duration": 8352,
-                      "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n    at C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts:12:56",
-                        "location": {
-                          "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                          "column": 56,
-                          "line": 12
-                        },
-                        "snippet": " \u001b[90m 10 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(lab())\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'checkout-pay'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'checkout-payment'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Paid'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m   test(\u001b[32m'order is confirmed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {      \u001b[90m// skipped after the failure\u001b[39m\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(lab())\u001b[33m;\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                            "column": 56,
-                            "line": 12
-                          },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    13 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n\n  10 |     await page.goto(lab());\n  11 |     await page.getByTestId('checkout-pay').click();\n> 12 |     await expect(page.getByTestId('checkout-payment')).toHaveText('Paid');\n     |                                                        ^\n  13 |   });\n  14 |   test('order is confirmed', async ({ page }) => {      // skipped after the failure\n  15 |     await page.goto(lab());\n    at C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts:12:56"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-30T08:56:02.729Z",
-                      "annotations": [
-                        {
-                          "type": "serial",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                            "line": 3,
-                            "column": 6
-                          }
-                        }
-                      ],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Testrig\\Desktop\\Lending wise\\test-results\\checkout-checkout-payment-goes-through-webkit\\error-context.md"
-                        }
-                      ],
-                      "errorLocation": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "column": 56,
                         "line": 12
                       }
@@ -588,7 +289,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -607,71 +308,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T08:55:14.141Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [
-                    {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-30T08:55:48.622Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Lending wise\\tests\\checkout.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [
-                    {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-11-30T08:56:11.179Z",
+                      "startTime": "2026-11-30T09:16:03.067Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -695,7 +332,7 @@
       "line": 0,
       "specs": [
         {
-          "title": "create an order",
+          "title": "create the first order",
           "ok": true,
           "tags": [],
           "tests": [
@@ -704,7 +341,7 @@
               "annotations": [
                 {
                   "type": "order",
-                  "description": "order-de3f15501f825e0a6f88-7b0972ddd3a51f7705d8"
+                  "description": "order-de3f15501f825e0a6f88-859f89861a66ce3c33f5"
                 }
               ],
               "expectedStatus": "passed",
@@ -715,82 +352,16 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 5601,
+                  "duration": 2056,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T08:55:00.609Z",
+                  "startTime": "2026-11-30T09:15:53.377Z",
                   "annotations": [
                     {
                       "type": "order",
-                      "description": "order-de3f15501f825e0a6f88-7b0972ddd3a51f7705d8"
-                    }
-                  ],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [
-                {
-                  "type": "order",
-                  "description": "order-de3f15501f825e0a6f88-cb1d04cee78e98597d26"
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 3,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 13367,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:55:21.170Z",
-                  "annotations": [
-                    {
-                      "type": "order",
-                      "description": "order-de3f15501f825e0a6f88-cb1d04cee78e98597d26"
-                    }
-                  ],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [
-                {
-                  "type": "order",
-                  "description": "order-de3f15501f825e0a6f88-2793a9bc3227a6143c8c"
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [
-                {
-                  "workerIndex": 7,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 3528,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:56:02.482Z",
-                  "annotations": [
-                    {
-                      "type": "order",
-                      "description": "order-de3f15501f825e0a6f88-2793a9bc3227a6143c8c"
+                      "description": "order-de3f15501f825e0a6f88-859f89861a66ce3c33f5"
                     }
                   ],
                   "attachments": []
@@ -799,10 +370,54 @@
               "status": "expected"
             }
           ],
-          "id": "de3f15501f825e0a6f88-7b0972ddd3a51f7705d8",
+          "id": "de3f15501f825e0a6f88-859f89861a66ce3c33f5",
           "file": "orders.spec.ts",
-          "line": 3,
-          "column": 1
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "create the second order",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-de3f15501f825e0a6f88-ca16cad89b3feb05ef04"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2389,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T09:15:53.348Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-de3f15501f825e0a6f88-ca16cad89b3feb05ef04"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de3f15501f825e0a6f88-ca16cad89b3feb05ef04",
+          "file": "orders.spec.ts",
+          "line": 6,
+          "column": 3
         }
       ]
     },
@@ -825,61 +440,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 3890,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:55:06.770Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
                   "workerIndex": 3,
-                  "parallelIndex": 1,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 6537,
+                  "duration": 4536,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T08:55:39.651Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [
-                {
-                  "workerIndex": 7,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 5023,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:56:06.235Z",
+                  "startTime": "2026-11-30T09:15:53.348Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -908,58 +477,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 4881,
+                  "duration": 3274,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T08:55:10.701Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 3,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 4965,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:55:46.220Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [
-                {
-                  "workerIndex": 8,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 5298,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:56:12.460Z",
+                  "startTime": "2026-11-30T09:15:55.830Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -986,60 +509,14 @@
               "results": [
                 {
                   "workerIndex": 2,
-                  "parallelIndex": 0,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 4239,
+                  "duration": 3218,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T08:55:14.894Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 5,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 8857,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:55:49.823Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [
-                {
-                  "workerIndex": 7,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 5073,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:56:11.286Z",
+                  "startTime": "2026-11-30T09:15:55.991Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1065,61 +542,15 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 3832,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:55:15.618Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
                   "workerIndex": 3,
-                  "parallelIndex": 1,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 4739,
+                  "duration": 3243,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T08:55:51.214Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [
-                {
-                  "workerIndex": 7,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 5181,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-11-30T08:56:16.418Z",
+                  "startTime": "2026-11-30T09:15:58.119Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1137,11 +568,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-30T08:54:59.354Z",
-    "duration": 82412.43000000001,
-    "expected": 18,
-    "skipped": 3,
-    "unexpected": 3,
+    "startTime": "2026-11-30T09:15:52.641Z",
+    "duration": 10447.489,
+    "expected": 7,
+    "skipped": 1,
+    "unexpected": 1,
     "flaky": 0
   }
 }

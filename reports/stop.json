@@ -2,205 +2,69 @@
   "config": {
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\Testrig\\Desktop\\Assignment\\node_modules\\@playwright\\test\\cli.js",
+      "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\node_modules\\@playwright\\test\\cli.js",
       "test",
       "--max-failures=1",
       "--reporter=json"
     ],
-    "configFile": "C:\\Users\\Testrig\\Desktop\\Assignment\\playwright.config.ts",
-    "rootDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
+    "configFile": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\playwright.config.ts",
+    "rootDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/tests",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": true,
     "globalSetup": null,
     "globalTeardown": null,
-    "globalTimeout": 600000,
+    "globalTimeout": 0,
     "grep": {},
     "grepInvert": null,
     "maxFailures": 1,
     "metadata": {
-      "actualWorkers": 2
+      "actualWorkers": 4
     },
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
+        "outputDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
-        },
-        "id": "setup",
-        "name": "setup",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/utils",
-        "testIgnore": [],
-        "testMatch": [
-          "**/global.setup.ts"
-        ],
-        "timeout": 30000
-      },
-      {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "id": "cleanup",
-        "name": "cleanup",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/utils",
-        "testIgnore": [],
-        "testMatch": [
-          "**/global.teardown.ts"
-        ],
-        "timeout": 30000
-      },
-      {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "id": "chromium-authenticated",
-        "name": "chromium-authenticated",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/members.spec.ts"
-        ],
-        "timeout": 30000
-      },
-      {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "chromium",
         "name": "chromium",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
-        "testIgnore": [
-          "**/members.spec.ts"
-        ],
+        "testDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/tests",
+        "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
         ],
         "timeout": 30000
       },
       {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
+        "outputDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "firefox",
         "name": "firefox",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
-        "testIgnore": [
-          "**/members.spec.ts"
-        ],
+        "testDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/tests",
+        "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
         ],
         "timeout": 30000
       },
       {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
+        "outputDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "webkit",
         "name": "webkit",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
-        "testIgnore": [
-          "**/members.spec.ts"
-        ],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000
-      },
-      {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "id": "mobile",
-        "name": "mobile",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
-        "testIgnore": [
-          "**/members.spec.ts"
-        ],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000
-      },
-      {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "id": "usd",
-        "name": "usd",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000
-      },
-      {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "id": "eu",
-        "name": "eu",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000
-      },
-      {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "id": "alice",
-        "name": "alice",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000
-      },
-      {
-        "outputDir": "C:/Users/Testrig/Desktop/Assignment/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "id": "bob",
-        "name": "bob",
-        "testDir": "C:/Users/Testrig/Desktop/Assignment/e2e",
+        "testDir": "c:/Users/Testrig/Documents/Personal Project/activity tracker/activity tracker/playwright/Testrig/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
@@ -212,121 +76,23 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
+        "outputDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "setup",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\utils",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\utils",
-        "testIgnore": [],
-        "testMatch": "**/global.setup.ts",
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
-          "trace": "on-first-retry",
-          "video": "on"
-        },
-        "dependencies": [],
-        "teardown": "cleanup",
-        "ignoreSnapshots": false,
-        "__projectId": "setup"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "cleanup",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\utils",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\utils",
-        "testIgnore": [],
-        "testMatch": "**/global.teardown.ts",
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
-          "trace": "on-first-retry",
-          "video": "on"
-        },
-        "dependencies": [],
-        "ignoreSnapshots": false,
-        "__projectId": "cleanup"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "chromium-authenticated",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": [],
-        "testMatch": "**/members.spec.ts",
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
-          "trace": "on-first-retry",
-          "video": "on",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
-          "viewport": {
-            "width": 1280,
-            "height": 720
-          },
-          "screen": {
-            "width": 1920,
-            "height": 1080
-          },
-          "deviceScaleFactor": 1,
-          "isMobile": false,
-          "hasTouch": false,
-          "defaultBrowserType": "chromium",
-          "storageState": "playwright/.auth/user.json"
-        },
-        "dependencies": [
-          "setup"
-        ],
-        "ignoreSnapshots": false,
-        "__projectId": "chromium-authenticated"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "name": "chromium",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": "**/members.spec.ts",
+        "testDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests",
+        "snapshotDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests",
+        "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
         ],
         "timeout": 30000,
         "use": {
           "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
           "trace": "on-first-retry",
-          "video": "on",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
           "viewport": {
             "width": 1280,
@@ -348,26 +114,23 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
+        "outputDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "name": "firefox",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": "**/members.spec.ts",
+        "testDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests",
+        "snapshotDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests",
+        "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
         ],
         "timeout": 30000,
         "use": {
           "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
           "trace": "on-first-retry",
-          "video": "on",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
           "viewport": {
             "width": 1280,
@@ -389,26 +152,23 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
+        "outputDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "name": "webkit",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": "**/members.spec.ts",
+        "testDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests",
+        "snapshotDir": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests",
+        "testIgnore": [],
         "testMatch": [
           "**/*.spec.ts"
         ],
         "timeout": 30000,
         "use": {
           "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
           "trace": "on-first-retry",
-          "video": "on",
           "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
           "viewport": {
             "width": 1280,
@@ -426,163 +186,6 @@
         "dependencies": [],
         "ignoreSnapshots": false,
         "__projectId": "webkit"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "mobile",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": "**/members.spec.ts",
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
-          "trace": "on-first-retry",
-          "video": "on",
-          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Mobile Safari/537.36",
-          "viewport": {
-            "width": 412,
-            "height": 839
-          },
-          "screen": {
-            "width": 412,
-            "height": 915
-          },
-          "deviceScaleFactor": 2.625,
-          "isMobile": true,
-          "hasTouch": true,
-          "defaultBrowserType": "chromium"
-        },
-        "dependencies": [],
-        "ignoreSnapshots": false,
-        "__projectId": "mobile"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "usd",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
-          "trace": "on-first-retry",
-          "video": "on",
-          "currency": "USD"
-        },
-        "dependencies": [],
-        "ignoreSnapshots": false,
-        "__projectId": "usd"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "eu",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
-          "trace": "on-first-retry",
-          "video": "on",
-          "currency": "EUR"
-        },
-        "dependencies": [],
-        "ignoreSnapshots": false,
-        "__projectId": "eu"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "alice",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
-          "trace": "on-first-retry",
-          "video": "on",
-          "person": "Alice"
-        },
-        "dependencies": [],
-        "ignoreSnapshots": false,
-        "__projectId": "alice"
-      },
-      {
-        "grep": {},
-        "grepInvert": null,
-        "outputDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 2
-        },
-        "name": "bob",
-        "testDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "snapshotDir": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.spec.ts"
-        ],
-        "timeout": 30000,
-        "use": {
-          "baseURL": "https://thedappled.com",
-          "actionTimeout": 10000,
-          "navigationTimeout": 30000,
-          "trace": "on-first-retry",
-          "video": "on",
-          "person": "Bob"
-        },
-        "dependencies": [],
-        "ignoreSnapshots": false,
-        "__projectId": "bob"
       }
     ],
     "quiet": false,
@@ -599,1814 +202,21 @@
     "tags": [],
     "updateSnapshots": "default",
     "updateSourceMethod": "patch",
-    "version": "1.65.2",
-    "workers": 2,
+    "version": "1.65.1",
+    "workers": 4,
     "webServer": null
   },
   "suites": [
     {
-      "title": "..\\utils\\global.setup.ts",
-      "file": "../utils/global.setup.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "sign in",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "setup",
-              "projectName": "setup",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 3947,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-10T09:45:30.734Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\global.setup.ts-sign-in-setup\\video.webm"
-                    }
-                  ]
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "e4eb4d1272d956fb120f-be0c34ccde0c0bea28a8",
-          "file": "../utils/global.setup.ts",
-          "line": 6,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "..\\utils\\global.teardown.ts",
-      "file": "../utils/global.teardown.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "sign out",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "cleanup",
-              "projectName": "cleanup",
-              "results": [
-                {
-                  "workerIndex": 3,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1895,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-10T09:45:41.956Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "05ed36a5ffdcbe241e99-751df70aaa25ae72fefb",
-          "file": "../utils/global.teardown.ts",
-          "line": 4,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "members.spec.ts",
-      "file": "members.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "opens the account already signed in",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium-authenticated",
-              "projectName": "chromium-authenticated",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "01480a904f937bb0a1f8-69827d406c99784214e5",
-          "file": "members.spec.ts",
-          "line": 3,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "advancedannotation.spec.ts",
-      "file": "advancedannotation.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "charts",
-          "file": "advancedannotation.spec.ts",
-          "line": 3,
-          "column": 6,
-          "specs": [
-            {
-              "title": "revenue chart shows 6 months",
-              "ok": true,
-              "tags": [
-                "charts",
-                "apps/advanced"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 1,
-                      "parallelIndex": 1,
-                      "status": "passed",
-                      "duration": 2341,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-10T09:45:30.770Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "video",
-                          "contentType": "video/webm",
-                          "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\advancedannotation-charts-revenue-chart-shows-6-months-chromium\\video.webm"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "b9b05bf6465cddd6f8b3-f7f5947466c98d0817a3",
-              "file": "advancedannotation.spec.ts",
-              "line": 16,
-              "column": 3
-            }
-          ]
-        },
-        {
-          "title": "settings",
-          "file": "advancedannotation.spec.ts",
-          "line": 22,
-          "column": 6,
-          "specs": [
-            {
-              "title": "turn on email alerts",
-              "ok": true,
-              "tags": [
-                "settings",
-                "apps/advanced"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 1,
-                      "parallelIndex": 1,
-                      "status": "passed",
-                      "duration": 2068,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-10T09:45:33.532Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "video",
-                          "contentType": "video/webm",
-                          "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\advancedannotation-settings-turn-on-email-alerts-chromium\\video.webm"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "b9b05bf6465cddd6f8b3-9a9bc0c62d24428c75fe",
-              "file": "advancedannotation.spec.ts",
-              "line": 35,
-              "column": 3
-            }
-          ]
-        },
-        {
-          "title": "reports",
-          "file": "advancedannotation.spec.ts",
-          "line": 43,
-          "column": 6,
-          "specs": [
-            {
-              "title": "daily summary @fast",
-              "ok": true,
-              "tags": [
-                "reports",
-                "apps/advanced",
-                "fast"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "issue",
-                      "description": "https://github.com/you/app/issues/58",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "owner",
-                      "description": "reports team",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "_runId",
-                      "description": "1796895938529"
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 2,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2237,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-10T09:45:36.230Z",
-                      "annotations": [
-                        {
-                          "type": "category",
-                          "description": "report",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                            "line": 43,
-                            "column": 6
-                          }
-                        },
-                        {
-                          "type": "issue",
-                          "description": "https://github.com/you/app/issues/58",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                            "line": 55,
-                            "column": 3
-                          }
-                        },
-                        {
-                          "type": "owner",
-                          "description": "reports team",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                            "line": 55,
-                            "column": 3
-                          }
-                        },
-                        {
-                          "type": "_runId",
-                          "description": "1796895938529"
-                        }
-                      ],
-                      "attachments": [
-                        {
-                          "name": "video",
-                          "contentType": "video/webm",
-                          "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\advancedannotation-reports-daily-summary-fast-chromium\\video.webm"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "issue",
-                      "description": "https://github.com/you/app/issues/58",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "owner",
-                      "description": "reports team",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "issue",
-                      "description": "https://github.com/you/app/issues/58",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "owner",
-                      "description": "reports team",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "issue",
-                      "description": "https://github.com/you/app/issues/58",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "owner",
-                      "description": "reports team",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "issue",
-                      "description": "https://github.com/you/app/issues/58",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "owner",
-                      "description": "reports team",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "issue",
-                      "description": "https://github.com/you/app/issues/58",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "owner",
-                      "description": "reports team",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "issue",
-                      "description": "https://github.com/you/app/issues/58",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "owner",
-                      "description": "reports team",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "issue",
-                      "description": "https://github.com/you/app/issues/58",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    },
-                    {
-                      "type": "owner",
-                      "description": "reports team",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 55,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "b9b05bf6465cddd6f8b3-000d5b3d51a9c5cdccd4",
-              "file": "advancedannotation.spec.ts",
-              "line": 55,
-              "column": 3
-            },
-            {
-              "title": "full year report @slow",
-              "ok": true,
-              "tags": [
-                "reports",
-                "apps/advanced",
-                "slow"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 1,
-                      "parallelIndex": 1,
-                      "status": "passed",
-                      "duration": 1931,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-10T09:45:35.620Z",
-                      "annotations": [
-                        {
-                          "type": "category",
-                          "description": "report",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                            "line": 43,
-                            "column": 6
-                          }
-                        }
-                      ],
-                      "attachments": [
-                        {
-                          "name": "video",
-                          "contentType": "video/webm",
-                          "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\advancedannotation-reports-full-year-report-slow-chromium\\video.webm"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "b9b05bf6465cddd6f8b3-4e839482882291866b9c",
-              "file": "advancedannotation.spec.ts",
-              "line": 76,
-              "column": 3
-            },
-            {
-              "title": "export to PDF",
-              "ok": true,
-              "tags": [
-                "reports",
-                "apps/advanced"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "skip",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 80,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": -1,
-                      "parallelIndex": -1,
-                      "status": "skipped",
-                      "duration": 0,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-12-10T09:45:37.573Z",
-                      "annotations": [
-                        {
-                          "type": "category",
-                          "description": "report",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                            "line": 43,
-                            "column": 6
-                          }
-                        },
-                        {
-                          "type": "skip",
-                          "location": {
-                            "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                            "line": 80,
-                            "column": 8
-                          }
-                        }
-                      ],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "skip",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 80,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "skip",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 80,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "skip",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 80,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "skip",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 80,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "skip",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 80,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "skip",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 80,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "category",
-                      "description": "report",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 43,
-                        "column": 6
-                      }
-                    },
-                    {
-                      "type": "skip",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\advancedannotation.spec.ts",
-                        "line": 80,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "b9b05bf6465cddd6f8b3-f8b132132650fbb8e2ac",
-              "file": "advancedannotation.spec.ts",
-              "line": 80,
-              "column": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "advancefixture.spec.ts",
-      "file": "advancefixture.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "sign up with the worker account",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "a259c22701a3ab36588e-f56fbe244f554fe61b3e",
-          "file": "advancefixture.spec.ts",
-          "line": 5,
-          "column": 1
-        },
-        {
-          "title": "prices use the project currency",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "a259c22701a3ab36588e-ee6d2ce17c9707ed61c4",
-          "file": "advancefixture.spec.ts",
-          "line": 18,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "allure_checkout.spec.ts",
-      "file": "allure_checkout.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "Verify checkout receipt",
-          "ok": false,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
-                  "status": "failed",
-                  "duration": 2753,
-                  "error": {
-                    "message": "Error: Playwright Test did not expect test.afterEach() to be called here.\nMost common reasons include:\n- You are calling test.afterEach() in a configuration file.\n- You are calling test.afterEach() in a file that is imported by the configuration file.\n- You have two different versions of @playwright/test. This usually happens\n  when one of the dependencies in your package.json depends on @playwright/test.\n- You are calling test.afterEach() from an async test.describe() block. Only sync ones are supported.",
-                    "stack": "Error: Playwright Test did not expect test.afterEach() to be called here.\nMost common reasons include:\n- You are calling test.afterEach() in a configuration file.\n- You are calling test.afterEach() in a file that is imported by the configuration file.\n- You have two different versions of @playwright/test. This usually happens\n  when one of the dependencies in your package.json depends on @playwright/test.\n- You are calling test.afterEach() from an async test.describe() block. Only sync ones are supported.\n    at C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\allure_checkout.spec.ts:12:14",
-                    "location": {
-                      "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\allure_checkout.spec.ts",
-                      "column": 14,
-                      "line": 12
-                    },
-                    "snippet": " \u001b[90m 10 |\u001b[39m          }\n \u001b[90m 11 |\u001b[39m         )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m         test\u001b[33m.\u001b[39mafterEach(\u001b[36masync\u001b[39m ({ allurePage }\u001b[33m,\u001b[39m testInfo) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m             \u001b[36mif\u001b[39m (testInfo\u001b[33m.\u001b[39mstatus \u001b[33m===\u001b[39m \u001b[32m'failed'\u001b[39m) {\n \u001b[90m 14 |\u001b[39m                 \u001b[36mconst\u001b[39m screenshot \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m allurePage\u001b[33m.\u001b[39mtakeReceiptScreenshot()\u001b[33m;\u001b[39m\n \u001b[90m 15 |\u001b[39m                 \u001b[36mawait\u001b[39m \u001b[33mAllureHelper\u001b[39m\u001b[33m.\u001b[39mattachScreenshot(screenshot)\u001b[33m;\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\allure_checkout.spec.ts",
-                        "column": 14,
-                        "line": 12
-                      },
-                      "message": "Error: Playwright Test did not expect test.afterEach() to be called here.\nMost common reasons include:\n- You are calling test.afterEach() in a configuration file.\n- You are calling test.afterEach() in a file that is imported by the configuration file.\n- You have two different versions of @playwright/test. This usually happens\n  when one of the dependencies in your package.json depends on @playwright/test.\n- You are calling test.afterEach() from an async test.describe() block. Only sync ones are supported.\n\n  10 |          }\n  11 |         );\n> 12 |         test.afterEach(async ({ allurePage }, testInfo) => {\n     |              ^\n  13 |             if (testInfo.status === 'failed') {\n  14 |                 const screenshot = await allurePage.takeReceiptScreenshot();\n  15 |                 await AllureHelper.attachScreenshot(screenshot);\n    at C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\allure_checkout.spec.ts:12:14"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "steps": [
-                    {
-                      "title": "Complete checkout process",
-                      "duration": 1786,
-                      "error": {
-                        "message": "Error: Playwright Test did not expect test.afterEach() to be called here.\nMost common reasons include:\n- You are calling test.afterEach() in a configuration file.\n- You are calling test.afterEach() in a file that is imported by the configuration file.\n- You have two different versions of @playwright/test. This usually happens\n  when one of the dependencies in your package.json depends on @playwright/test.\n- You are calling test.afterEach() from an async test.describe() block. Only sync ones are supported.",
-                        "stack": "Error: Playwright Test did not expect test.afterEach() to be called here.\nMost common reasons include:\n- You are calling test.afterEach() in a configuration file.\n- You are calling test.afterEach() in a file that is imported by the configuration file.\n- You have two different versions of @playwright/test. This usually happens\n  when one of the dependencies in your package.json depends on @playwright/test.\n- You are calling test.afterEach() from an async test.describe() block. Only sync ones are supported.\n    at C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\allure_checkout.spec.ts:12:14",
-                        "location": {
-                          "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\allure_checkout.spec.ts",
-                          "column": 14,
-                          "line": 12
-                        },
-                        "snippet": " \u001b[90m 10 |\u001b[39m          }\n \u001b[90m 11 |\u001b[39m         )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m         test\u001b[33m.\u001b[39mafterEach(\u001b[36masync\u001b[39m ({ allurePage }\u001b[33m,\u001b[39m testInfo) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m             \u001b[36mif\u001b[39m (testInfo\u001b[33m.\u001b[39mstatus \u001b[33m===\u001b[39m \u001b[32m'failed'\u001b[39m) {\n \u001b[90m 14 |\u001b[39m                 \u001b[36mconst\u001b[39m screenshot \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m allurePage\u001b[33m.\u001b[39mtakeReceiptScreenshot()\u001b[33m;\u001b[39m\n \u001b[90m 15 |\u001b[39m                 \u001b[36mawait\u001b[39m \u001b[33mAllureHelper\u001b[39m\u001b[33m.\u001b[39mattachScreenshot(screenshot)\u001b[33m;\u001b[39m"
-                      },
-                      "steps": [
-                        {
-                          "title": "Open checkout practice page",
-                          "duration": 1785
-                        }
-                      ]
-                    }
-                  ],
-                  "startTime": "2026-12-10T09:45:37.619Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "Allure Metadata (metadata)",
-                      "contentType": "application/vnd.allure.message+json",
-                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6IkUtQ29tbWVyY2UifV19fQ=="
-                    },
-                    {
-                      "name": "Allure Metadata (metadata)",
-                      "contentType": "application/vnd.allure.message+json",
-                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkNoZWNrb3V0In1dfX0="
-                    },
-                    {
-                      "name": "Allure Metadata (metadata)",
-                      "contentType": "application/vnd.allure.message+json",
-                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJPcmRlciBQbGFjZW1lbnQifV19fQ=="
-                    },
-                    {
-                      "name": "Allure Metadata (metadata)",
-                      "contentType": "application/vnd.allure.message+json",
-                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJjcml0aWNhbCJ9XX19"
-                    },
-                    {
-                      "name": "Allure Metadata (metadata)",
-                      "contentType": "application/vnd.allure.message+json",
-                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJBdXRvbWF0aW9uIFRlYW0ifV19fQ=="
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\allure_checkout-Verify-checkout-receipt-chromium\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\allure_checkout-Verify-checkout-receipt-chromium\\error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\allure_checkout.spec.ts",
-                    "column": 14,
-                    "line": 12
-                  }
-                }
-              ],
-              "status": "unexpected"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "bda09dc84fcc9f36f2a2-21d4d8b2e8eb05ff6c3e",
-          "file": "allure_checkout.spec.ts",
-          "line": 4,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "assignment1_login.spec.ts",
-      "file": "assignment1_login.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "signs in with the .env credentials",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 0,
-                  "status": "interrupted",
-                  "duration": 2209,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-10T09:45:38.768Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\assignment1_login-signs-in-with-the-env-credentials-chromium\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Testrig\\Desktop\\Assignment\\test-results\\assignment1_login-signs-in-with-the-env-credentials-chromium\\error-context.md"
-                    }
-                  ]
-                }
-              ],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "42e6dca81b0b33a22e17-29f673fc81330bab517c",
-          "file": "assignment1_login.spec.ts",
-          "line": 3,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "chat.spec.ts",
-      "file": "chat.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "welcomes the person",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "6dac514d5d837ca37b9e-b61c9ca4bcfcf8d5f95a",
-          "file": "chat.spec.ts",
-          "line": 3,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "checkout_parallel.spec.ts",
-      "file": "checkout_parallel.spec.ts",
+      "title": "checkout.spec.ts",
+      "file": "checkout.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
           "title": "checkout",
-          "file": "checkout_parallel.spec.ts",
+          "file": "checkout.spec.ts",
           "line": 3,
           "column": 6,
           "specs": [
@@ -2421,7 +231,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2430,8 +240,31 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2001,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T09:03:37.356Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
+                            "line": 3,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 },
                 {
                   "timeout": 30000,
@@ -2439,7 +272,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2448,7 +281,36 @@
                   "expectedStatus": "passed",
                   "projectId": "firefox",
                   "projectName": "firefox",
-                  "results": [],
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 3,
+                      "status": "interrupted",
+                      "duration": 2723,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T09:03:42.334Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
+                            "line": 3,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\test-results\\checkout-checkout-cart-is-ready-firefox\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
                   "status": "skipped"
                 },
                 {
@@ -2457,7 +319,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2468,106 +330,16 @@
                   "projectName": "webkit",
                   "results": [],
                   "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
                 }
               ],
-              "id": "ea1f9b421f64a8b5c58c-5d85ddb7fe9dc1d0543f",
-              "file": "checkout_parallel.spec.ts",
-              "line": 6,
+              "id": "25ab1bfc84c57e3e3a45-56eae4f2a2b72ab38b4f",
+              "file": "checkout.spec.ts",
+              "line": 5,
               "column": 3
             },
             {
               "title": "payment goes through",
-              "ok": true,
+              "ok": false,
               "tags": [],
               "tests": [
                 {
@@ -2576,7 +348,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2585,8 +357,61 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5761,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n    at c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts:12:56",
+                        "location": {
+                          "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
+                          "column": 56,
+                          "line": 12
+                        },
+                        "snippet": " \u001b[90m 10 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(lab())\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'checkout-pay'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'checkout-payment'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Paid'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m   test(\u001b[32m'order is confirmed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {      \u001b[90m// skipped after the failure\u001b[39m\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(lab())\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
+                            "column": 56,
+                            "line": 12
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('checkout-payment')\nExpected: \u001b[32m\"Paid\"\u001b[39m\nReceived: \u001b[31m\"Service unavailable\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('checkout-payment') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('checkout-payment')\u001b[22m\n\u001b[2m    14 × locator resolved to <span data-testid=\"checkout-payment\" class=\"text-sm font-bold text-red-600\">Service unavailable</span>\u001b[22m\n\u001b[2m       - unexpected value \"Service unavailable\"\u001b[22m\n\n\n  10 |     await page.goto(lab());\n  11 |     await page.getByTestId('checkout-pay').click();\n> 12 |     await expect(page.getByTestId('checkout-payment')).toHaveText('Paid');\n     |                                                        ^\n  13 |   });\n  14 |   test('order is confirmed', async ({ page }) => {      // skipped after the failure\n  15 |     await page.goto(lab());\n    at c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts:12:56"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T09:03:39.626Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
+                            "line": 3,
+                            "column": 6
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\test-results\\checkout-checkout-payment-goes-through-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
+                        "column": 56,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
                 },
                 {
                   "timeout": 30000,
@@ -2594,7 +419,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2612,7 +437,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2623,101 +448,11 @@
                   "projectName": "webkit",
                   "results": [],
                   "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
                 }
               ],
-              "id": "ea1f9b421f64a8b5c58c-d72ea0903de2370bac83",
-              "file": "checkout_parallel.spec.ts",
-              "line": 11,
+              "id": "25ab1bfc84c57e3e3a45-f53c7352c17b78225756",
+              "file": "checkout.spec.ts",
+              "line": 9,
               "column": 3
             },
             {
@@ -2731,7 +466,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2749,7 +484,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2767,7 +502,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
+                        "file": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\tests\\checkout.spec.ts",
                         "line": 3,
                         "column": 6
                       }
@@ -2778,982 +513,12 @@
                   "projectName": "webkit",
                   "results": [],
                   "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\checkout_parallel.spec.ts",
-                        "line": 3,
-                        "column": 6
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
                 }
               ],
-              "id": "ea1f9b421f64a8b5c58c-6e75d4acf2b13f13293f",
-              "file": "checkout_parallel.spec.ts",
-              "line": 17,
+              "id": "25ab1bfc84c57e3e3a45-37472e3af9820762a551",
+              "file": "checkout.spec.ts",
+              "line": 14,
               "column": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "checkout.spec.ts",
-      "file": "checkout.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "checks out two products",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "25ab1bfc84c57e3e3a45-8741c9f2c23c3980b24f",
-          "file": "checkout.spec.ts",
-          "line": 3,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "coupons.spec.ts",
-      "file": "coupons.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "coupon SAVE10",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "754bc36b729af055b674-31c78b98ca344875492c",
-          "file": "coupons.spec.ts",
-          "line": 24,
-          "column": 3
-        },
-        {
-          "title": "coupon SAVE25",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "754bc36b729af055b674-38d4b89a341a67d788b1",
-          "file": "coupons.spec.ts",
-          "line": 24,
-          "column": 3
-        },
-        {
-          "title": "coupon BOGUS",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "754bc36b729af055b674-22401fc1d5366ab79a8a",
-          "file": "coupons.spec.ts",
-          "line": 24,
-          "column": 3
-        }
-      ]
-    },
-    {
-      "title": "greet.spec.ts",
-      "file": "greet.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "greets Alice",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "8d200e5ae96686d05977-087134ccbef11f4d2da7",
-          "file": "greet.spec.ts",
-          "line": 6,
-          "column": 3
-        },
-        {
-          "title": "greets Bob",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "8d200e5ae96686d05977-464e71d1eeddd0d07541",
-          "file": "greet.spec.ts",
-          "line": 6,
-          "column": 3
-        },
-        {
-          "title": "greets Charlie",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "8d200e5ae96686d05977-68bdb3e9c0f500ef463e",
-          "file": "greet.spec.ts",
-          "line": 6,
-          "column": 3
-        }
-      ],
-      "suites": [
-        {
-          "title": "greeting Alice",
-          "file": "greet.spec.ts",
-          "line": 14,
-          "column": 8,
-          "specs": [
-            {
-              "title": "shows the heading",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "8d200e5ae96686d05977-9a3bb24a685031af30ae",
-              "file": "greet.spec.ts",
-              "line": 19,
-              "column": 5
-            }
-          ]
-        },
-        {
-          "title": "greeting Bob",
-          "file": "greet.spec.ts",
-          "line": 14,
-          "column": 8,
-          "specs": [
-            {
-              "title": "shows the heading",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "8d200e5ae96686d05977-df48bc1eac73b768e95d",
-              "file": "greet.spec.ts",
-              "line": 19,
-              "column": 5
-            }
-          ]
-        },
-        {
-          "title": "greeting Charlie",
-          "file": "greet.spec.ts",
-          "line": 14,
-          "column": 8,
-          "specs": [
-            {
-              "title": "shows the heading",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "8d200e5ae96686d05977-9a252fd0db65d51134d3",
-              "file": "greet.spec.ts",
-              "line": 19,
-              "column": 5
             }
           ]
         }
@@ -3772,20 +537,74 @@
           "tests": [
             {
               "timeout": 30000,
-              "annotations": [],
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-de3f15501f825e0a6f88-7b0972ddd3a51f7705d8"
+                }
+              ],
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1690,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T09:03:37.367Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-de3f15501f825e0a6f88-7b0972ddd3a51f7705d8"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             },
             {
               "timeout": 30000,
-              "annotations": [],
+              "annotations": [
+                {
+                  "type": "order",
+                  "description": "order-de3f15501f825e0a6f88-cb1d04cee78e98597d26"
+                }
+              ],
               "expectedStatus": "passed",
               "projectId": "firefox",
               "projectName": "firefox",
-              "results": [],
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "interrupted",
+                  "duration": 2063,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T09:03:43.113Z",
+                  "annotations": [
+                    {
+                      "type": "order",
+                      "description": "order-de3f15501f825e0a6f88-cb1d04cee78e98597d26"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "c:\\Users\\Testrig\\Documents\\Personal Project\\activity tracker\\activity tracker\\playwright\\Testrig\\test-results\\orders-create-an-order-firefox\\error-context.md"
+                    }
+                  ]
+                }
+              ],
               "status": "skipped"
             },
             {
@@ -3796,568 +615,12 @@
               "projectName": "webkit",
               "results": [],
               "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
             }
           ],
           "id": "de3f15501f825e0a6f88-7b0972ddd3a51f7705d8",
           "file": "orders.spec.ts",
           "line": 3,
           "column": 1
-        }
-      ]
-    },
-    {
-      "title": "practice-page.spec.ts",
-      "file": "practice-page.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "annotations practice page",
-          "file": "practice-page.spec.ts",
-          "line": 3,
-          "column": 6,
-          "specs": [
-            {
-              "title": "SAVE10 takes 10% off",
-              "ok": true,
-              "tags": [
-                "practice",
-                "smoke"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "issue",
-                      "description": "SAVE10 gives 20% off",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 8,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "issue",
-                      "description": "SAVE10 gives 20% off",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 8,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "issue",
-                      "description": "SAVE10 gives 20% off",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 8,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "issue",
-                      "description": "SAVE10 gives 20% off",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 8,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "issue",
-                      "description": "SAVE10 gives 20% off",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 8,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "issue",
-                      "description": "SAVE10 gives 20% off",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 8,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "issue",
-                      "description": "SAVE10 gives 20% off",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 8,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "issue",
-                      "description": "SAVE10 gives 20% off",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 8,
-                        "column": 3
-                      }
-                    }
-                  ],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "193c83a2ded7219b2a9a-c854806242d307eecbe7",
-              "file": "practice-page.spec.ts",
-              "line": 8,
-              "column": 3
-            },
-            {
-              "title": "export CSV",
-              "ok": true,
-              "tags": [
-                "practice",
-                "regression"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "193c83a2ded7219b2a9a-7bb66ddac774f4d91794",
-              "file": "practice-page.spec.ts",
-              "line": 17,
-              "column": 3
-            },
-            {
-              "title": "dark-mode export",
-              "ok": true,
-              "tags": [
-                "practice"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "fixme",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 24,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "fixme",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 24,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "fixme",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 24,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "fixme",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 24,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "fixme",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 24,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "fixme",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 24,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "fixme",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 24,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [
-                    {
-                      "type": "fixme",
-                      "location": {
-                        "file": "C:\\Users\\Testrig\\Desktop\\Assignment\\e2e\\practice-page.spec.ts",
-                        "line": 24,
-                        "column": 8
-                      }
-                    }
-                  ],
-                  "expectedStatus": "skipped",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "193c83a2ded7219b2a9a-a022227bd9ab1dd288b7",
-              "file": "practice-page.spec.ts",
-              "line": 24,
-              "column": 8
-            },
-            {
-              "title": "copy link",
-              "ok": true,
-              "tags": [
-                "practice"
-              ],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "firefox",
-                  "projectName": "firefox",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "webkit",
-                  "projectName": "webkit",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "mobile",
-                  "projectName": "mobile",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "usd",
-                  "projectName": "usd",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "eu",
-                  "projectName": "eu",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "alice",
-                  "projectName": "alice",
-                  "results": [],
-                  "status": "skipped"
-                },
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "bob",
-                  "projectName": "bob",
-                  "results": [],
-                  "status": "skipped"
-                }
-              ],
-              "id": "193c83a2ded7219b2a9a-02c0d566bb5457134f4f",
-              "file": "practice-page.spec.ts",
-              "line": 26,
-              "column": 3
-            }
-          ]
         }
       ]
     },
@@ -4378,8 +641,22 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3983,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T09:03:37.359Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             },
             {
               "timeout": 30000,
@@ -4396,51 +673,6 @@
               "expectedStatus": "passed",
               "projectId": "webkit",
               "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
               "results": [],
               "status": "skipped"
             }
@@ -4461,8 +693,22 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4079,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T09:03:37.367Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             },
             {
               "timeout": 30000,
@@ -4479,51 +725,6 @@
               "expectedStatus": "passed",
               "projectId": "webkit",
               "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
               "results": [],
               "status": "skipped"
             }
@@ -4544,8 +745,22 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3102,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T09:03:39.341Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             },
             {
               "timeout": 30000,
@@ -4562,51 +777,6 @@
               "expectedStatus": "passed",
               "projectId": "webkit",
               "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
               "results": [],
               "status": "skipped"
             }
@@ -4627,8 +797,22 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3145,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T09:03:41.617Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             },
             {
               "timeout": 30000,
@@ -4645,51 +829,6 @@
               "expectedStatus": "passed",
               "projectId": "webkit",
               "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
               "results": [],
               "status": "skipped"
             }
@@ -4700,180 +839,6 @@
           "column": 3
         }
       ]
-    },
-    {
-      "title": "timeout.spec.ts",
-      "file": "timeout.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "builds the sales report",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "ba012dc171f0d24ed5f5-7636d24abb51294ca913",
-          "file": "timeout.spec.ts",
-          "line": 3,
-          "column": 1
-        },
-        {
-          "title": "exports the CSV",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "webkit",
-              "projectName": "webkit",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "mobile",
-              "projectName": "mobile",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "usd",
-              "projectName": "usd",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "eu",
-              "projectName": "eu",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "alice",
-              "projectName": "alice",
-              "results": [],
-              "status": "skipped"
-            },
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "bob",
-              "projectName": "bob",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "ba012dc171f0d24ed5f5-4e6c7d979de335d11275",
-          "file": "timeout.spec.ts",
-          "line": 11,
-          "column": 1
-        }
-      ]
     }
   ],
   "errors": [
@@ -4882,10 +847,10 @@
     }
   ],
   "stats": {
-    "startTime": "2026-12-10T09:45:29.152Z",
-    "duration": 15243.273,
+    "startTime": "2026-11-30T09:03:36.681Z",
+    "duration": 10337.343,
     "expected": 6,
-    "skipped": 272,
+    "skipped": 17,
     "unexpected": 1,
     "flaky": 0
   }
