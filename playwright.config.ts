@@ -24,8 +24,7 @@ export default defineConfig<{ currency: string; person: string }>({
   },
  
   reporter: [
-    ['list'],
-    ['allure-playwright']
+    ['list'],['allure-playwright']
   ],
  
 
