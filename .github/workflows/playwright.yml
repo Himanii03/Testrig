@@ -72,9 +72,8 @@ jobs:
           Global_TOKEN: ${{ secrets.GLOBAL_TOKEN }}
           Allure_TOKEN: ${{ secrets.ALLURE_TOKEN }}
 
-      # Allure 
-
-       - name: Generate Allure HTML report
+      # Allure
+      - name: Generate Allure HTML report
         if: always()
         run: npx allure generate allure-results -o allure-report --clean
 
