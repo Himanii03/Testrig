@@ -39,10 +39,7 @@ jobs:
 
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps chromium firefox webkit
-        
-      - name: Start application
-        run: npm run dev &
-
+    
       - name: Run Advanced tests
         run: npx playwright test e2e/advancedannotation.spec.ts --project=chromium --project=firefox --project=webkit
         env:
