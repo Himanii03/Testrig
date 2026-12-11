@@ -1,4 +1,4 @@
-import { test, expect } from '../fixtures/parallel_fixture';
+import { test } from '../fixtures/parallel_fixture';
 
 test.describe.configure({ mode: 'parallel' });
 
@@ -8,4 +8,4 @@ for (const name of ['daily', 'weekly', 'monthly', 'yearly']) {
     await reports.generateReport(name);
     await reports.verifyReport(name);
   });
-}
+} 

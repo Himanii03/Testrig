@@ -77,7 +77,7 @@ test.describe('reports', {
     await expect(advancedAnnotation.reportYear).toBeVisible();
   });
 
-  test.skip('export to PDF', async ({ page }) => {
+  test.skip('export to PDF', async () => {
   });
 
 });
