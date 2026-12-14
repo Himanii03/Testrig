@@ -1,5 +1,6 @@
 
 import * as allure from 'allure-js-commons';
+import * as fs from 'fs';
 
 export class AllureHelper {
     static async addMetadata() {
