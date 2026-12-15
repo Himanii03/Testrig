@@ -1,4 +1,6 @@
-import { test as pageTest, expect } from '@playwright/test';
+
+import { test as pageTest, expect } from './baseFixture';
+import { Logger } from '../utils/logger';
 
 import { practicePages } from '../pages/practice_page';
 import { Chat } from '../pages/chat';
@@ -10,20 +12,22 @@ export const test = pageTest.extend<{
 
   person: ['John', { option: true }],
 
-  page: async ({ page, person }, use, testInfo) => {
+  page: async ({ page, person }, use) => {
 
-    testInfo.annotations.push({
-      type: 'person',
-      description: person
-    });
+    try {
+      await page.goto(practicePages.parameterize());
+      await page.getByLabel('User Name').fill(person);
+      await page.getByText('Enter chat room').click();
 
-    await page.goto(practicePages.parameterize());
+      Logger.log(`FIXTURE ACTION: Entered chat room for ${person}`);
 
-    await page.getByLabel('User Name').fill(person);
+      await use(page);
 
-    await page.getByText('Enter chat room').click();
-
-    await use(page);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      Logger.log(`FIXTURE FAILED: Parameterized chat setup | ${message}`);
+      throw error;
+    }
   },
 
   chat: async ({ page }, use) => {

@@ -1,4 +1,5 @@
-import { test as pageTest, expect } from '@playwright/test';
+
+import { test as pageTest, expect } from './baseFixture';
 import { EnvLogin } from '../pages/login';
 
 export const test = pageTest.extend<{

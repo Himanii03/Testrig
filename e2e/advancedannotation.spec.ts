@@ -1,3 +1,4 @@
+
 import { test, expect } from '../fixtures/advancedannotation_fixture';
 
 test.describe('charts', {
@@ -24,11 +25,6 @@ test.describe('settings', {
 }, () => {
 
   test.beforeEach(async ({ advancedAnnotation }) => {
-    test.fixme(
-      test.info().project.use.isMobile === true,
-      'Settings are not on mobile yet'
-    );
-
     await advancedAnnotation.open();
   });
 
@@ -65,11 +61,6 @@ test.describe('reports', {
     ],
   }, async ({ advancedAnnotation }) => {
 
-    test.info().annotations.push({
-      type: '_runId',
-      description: String(Date.now()),
-    });
-
     await expect(advancedAnnotation.reportDaily).toBeVisible();
   });
 
@@ -77,7 +68,7 @@ test.describe('reports', {
     await expect(advancedAnnotation.reportYear).toBeVisible();
   });
 
-  test.skip('export to PDF', async () => {
+  test.skip('expor t to PDF', async () => {
   });
 
 });

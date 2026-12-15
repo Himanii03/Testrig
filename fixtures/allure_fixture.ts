@@ -1,10 +1,9 @@
 
-import { test as base } from '@playwright/test';
+import { test as base, expect } from './baseFixture';
 import { AllureReport } from '../pages/allure_page';
 
 type MyFixtures = {
     allurePage: AllureReport;
-
 };
 
 export const test = base.extend<MyFixtures>({
@@ -14,4 +13,4 @@ export const test = base.extend<MyFixtures>({
     },
 });
 
-export { expect } from '@playwright/test';
+export { expect };

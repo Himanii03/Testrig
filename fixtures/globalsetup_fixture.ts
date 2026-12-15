@@ -1,4 +1,5 @@
-import { test as pageTest, expect } from '@playwright/test';
+
+import { test as pageTest, expect } from './baseFixture';
 import { GlobalSetup } from '../pages/globalsetup';
 
 export const test = pageTest.extend<{
@@ -9,4 +10,4 @@ export const test = pageTest.extend<{
   },
 });
 
-export { expect };  
+export { expect };

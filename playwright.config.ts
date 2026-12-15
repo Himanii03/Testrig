@@ -4,6 +4,7 @@ import 'dotenv/config';
 import dotenv from 'dotenv';
 import path from 'path';
 
+
 dotenv.config({
   path: path.resolve(__dirname, '.env'),
 });
@@ -11,6 +12,7 @@ dotenv.config({
 export default defineConfig<{ currency: string; person: string }>({
   testDir: './e2e',
   testMatch: ['**/*.spec.ts'],
+  globalSetup: './utils/logger.ts',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
@@ -22,11 +24,11 @@ export default defineConfig<{ currency: string; person: string }>({
   expect: {
     timeout: 5_000,
   },
- 
+
   reporter: [
-    ['list'],['allure-playwright']
+    ['list'], ['allure-playwright']
   ],
- 
+
 
   use: {
     baseURL: process.env.BASE_URL || 'https://thedappled.com',

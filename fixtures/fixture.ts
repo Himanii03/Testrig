@@ -1,4 +1,5 @@
-import { test as pageTest, expect } from '@playwright/test';
+
+import { test as pageTest, expect } from './baseFixture';
 import { LoginPage } from '../pages/loginpage';
 import { ProductsPage } from '../pages/productspage';
 import { CartPage } from '../pages/cartpage';

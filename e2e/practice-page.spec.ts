@@ -1,3 +1,4 @@
+
 import { test, expect } from '../fixtures/annotation_fixture';
 
 test.describe('annotations practice page', { tag: '@practice' }, () => {
@@ -21,14 +22,12 @@ test.describe('annotations practice page', { tag: '@practice' }, () => {
       .toHaveText('Export ready', { timeout: 45_000 });
   });
 
-  test.fixme('dark-mode export', async () => {});
+  test.fixme('dark-mode export', async () => { });
 
   test('copy link', async ({ practicePage, browserName }) => {
     test.skip(browserName === 'webkit', 'Clipboard is not supported on WebKit');
-    test.info().annotations.push({ type: 'browser', description: browserName });
+
     await practicePage.copyLink();
     await expect(practicePage.copyStatus).toHaveText('Link copied');
   });
 });
-
-
