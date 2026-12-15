@@ -15,8 +15,6 @@ teardown('sign out', async ({ browser }) => {
     await globalSetup.signOut();
     Logger.log('TEST PASSED: Global sign-out teardown');
   } catch (error) {
-    const message = error instanceof Error ? error.message : String(error);
-    Logger.log(`TEST FAILED: Global sign-out teardown | ${message}`);
     throw error;
   } finally {
     await page.close();

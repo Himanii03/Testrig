@@ -8,34 +8,86 @@ export class AllureReport {
     checkoutHeading: Locator;
 
     constructor(private page: Page) {
+
         this.checkoutHeading = this.page.getByTestId('heading');
+
     }
 
     async open() {
         Logger.log('STEP STARTED: Opening Allure report page');
 
-        await this.page.goto(practicePages.allure_report());
+        try {
+            const response = await this.page.goto(
+                practicePages.allure_report()
+            );
 
-        Logger.log('STEP PASSED: Allure report page opened successfully');
+            if (!response || !response.ok()) {
+                throw new Error(
+                    `Allure report page failed to load. HTTP Status: ${response?.status() ?? 'No response'
+                    }`
+                );
+            }
+
+            await this.checkoutHeading.waitFor({
+                state: 'visible',
+                timeout: 10000
+            });
+
+            Logger.log(
+                'STEP PASSED: Allure report page opened successfully'
+            );
+
+        } catch (error) {
+            Logger.log(
+                `STEP FAILED: Allure report page failed to open. ${error instanceof Error ? error.message : String(error)
+                }`
+            );
+
+            throw error;
+        }
     }
 
     async verifyPracticePage() {
         Logger.log('STEP STARTED: Verifying Allure practice page URL');
 
-        await expect(this.page).toHaveURL(/\/testing\/(annotations|allure-reports)\/lab(?:\?.*)?$/);
+        try {
+            await expect(this.page).toHaveURL(
+                /\/testing\/(annotations|allure-reports)\/lab(?:\?.*)?$/
+            );
 
-        Logger.log('STEP PASSED: Allure practice page URL verified');
+            Logger.log(
+                'STEP PASSED: Allure practice page URL verified'
+            );
+
+        } catch (error) {
+            Logger.log(
+                `STEP FAILED: Allure practice page URL verification failed. ${error instanceof Error ? error.message : String(error)
+                }`
+            );
+
+            throw error;
+        }
     }
 
     async takeReceiptScreenshot() {
         Logger.log('STEP STARTED: Taking receipt screenshot');
 
-        const screenshot = await this.page.screenshot({
-            fullPage: true,
-        });
+        try {
+            const screenshot = await this.page.screenshot({
+                fullPage: true,
+            });
 
-        Logger.log('STEP PASSED: Receipt screenshot captured');
+            Logger.log('STEP PASSED: Receipt screenshot captured');
 
-        return screenshot;
+            return screenshot;
+
+        } catch (error) {
+            Logger.log(
+                `STEP FAILED: Receipt screenshot failed. ${error instanceof Error ? error.message : String(error)
+                }`
+            );
+
+            throw error;
+        }
     }
 }

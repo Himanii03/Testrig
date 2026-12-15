@@ -11,17 +11,14 @@ export const test = pageTest.extend<{
   checkout: Checkout;
 }>({
   reports: async ({ page }, use) => {
-    Logger.log('FIXTURE ACTION: Initializing reports fixture');
     await use(new Reports(page));
   },
 
   orders: async ({ page }, use) => {
-    Logger.log('FIXTURE ACTION: Initializing orders fixture');
     await use(new Orders(page));
   },
 
   checkout: async ({ page }, use) => {
-    Logger.log('FIXTURE ACTION: Initializing checkout fixture');
     await use(new Checkout(page));
   },
 });

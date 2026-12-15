@@ -9,30 +9,68 @@ export class Orders {
   orderResult: Locator;
 
   constructor(private page: Page) {
+
     this.orderIdInput = this.page.getByTestId('order-id');
     this.orderCreateButton = this.page.getByTestId('order-create');
     this.orderResult = this.page.getByTestId('order-result');
+
   }
 
   async open() {
     Logger.log('STEP STARTED: Opening orders page');
 
-    await this.page.goto(practicePages.parallel());
+    try {
+      const response = await this.page.goto(
+        practicePages.parallel()
+      );
 
-    Logger.log('STEP PASSED: Orders page opened successfully');
+      if (!response || !response.ok()) {
+        throw new Error(
+          `Orders page failed to load. HTTP Status: ${response?.status() ?? 'No response'
+          }`
+        );
+      }
+
+      await this.orderIdInput.waitFor({
+        state: 'visible',
+        timeout: 10000
+      });
+
+      Logger.log('STEP PASSED: Orders page opened successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Orders page failed to open. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 
   async createOrder(id: string) {
-    Logger.log('STEP STARTED: Entering order ID');
+    Logger.log('STEP STARTED: Creating order');
 
-    await this.orderIdInput.fill(id);
+    try {
+      Logger.log('STEP STARTED: Entering order ID');
 
-    Logger.log('STEP PASSED: Order ID entered');
+      await this.orderIdInput.fill(id);
 
-    Logger.log('STEP STARTED: Clicking create order button');
+      Logger.log('STEP PASSED: Order ID entered successfully');
 
-    await this.orderCreateButton.click();
+      Logger.log('STEP STARTED: Clicking create order button');
 
-    Logger.log('STEP PASSED: Create order button clicked');
+      await this.orderCreateButton.click();
+
+      Logger.log('STEP PASSED: Create order button clicked successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Creating order failed. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 }

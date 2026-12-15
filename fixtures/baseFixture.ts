@@ -6,7 +6,6 @@ export const test = base.extend({
 
     page: async ({ page }, use) => {
 
-        Logger.info('FIXTURE ACTION: Initializing orders fixture');
 
         await use(page);
 
@@ -21,16 +20,19 @@ test.beforeEach(async () => {
 
 
 test.afterEach(async ({ }, testInfo) => {
+    if (testInfo.status === 'failed') {
+        Logger.fail('TEST FAILED');
+    } else if (testInfo.status === 'timedOut') {
+        Logger.fail('TEST FAILED: TIMEOUT');
+    } else if (testInfo.status === 'passed') {
+        Logger.pass('TEST PASSED');
+    } else if (testInfo.status === 'skipped') {
+        Logger.info('TEST SKIPPED');
+    } else {
+        Logger.info(`TEST STATUS: ${testInfo.status}`);
+    }
 
-    const errorMessage: string = String(
-        testInfo.error?.message || 'Unknown error'
-    );
-
-    Logger.logTestResult(
-        testInfo.status,
-        errorMessage
-    );
-
+    Logger.info('TEST FINISHED');
 });
 
 export { expect };

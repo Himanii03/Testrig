@@ -24,8 +24,6 @@ export const test = pageTest.extend<{
       await use(page);
 
     } catch (error) {
-      const message = error instanceof Error ? error.message : String(error);
-      Logger.log(`FIXTURE FAILED: Parameterized chat setup | ${message}`);
       throw error;
     }
   },

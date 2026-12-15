@@ -13,6 +13,7 @@ export class PracticePage {
   copyStatus: Locator;
 
   constructor(private page: Page) {
+
     this.couponInput = this.page.getByTestId('coupon-input');
     this.couponApply = this.page.getByTestId('coupon-apply');
     this.exportButton = this.page.getByTestId('export-button');
@@ -21,44 +22,95 @@ export class PracticePage {
     this.exportStatus = this.page.getByTestId('export-status');
     this.copyStatus = this.page.getByTestId('copy-status');
 
-    Logger.log('PRACTICE PAGE: Locators initialized');
   }
 
   async open() {
     Logger.log('STEP STARTED: Opening practice page');
 
-    await this.page.goto(practicePages.annotationPage());
+    try {
+      const response = await this.page.goto(
+        practicePages.annotationPage()
+      );
 
-    Logger.log('STEP PASSED: Practice page opened successfully');
+      if (!response || !response.ok()) {
+        throw new Error(
+          `Practice page failed to load. HTTP Status: ${response?.status() ?? 'No response'
+          }`
+        );
+      }
+
+      await this.couponInput.waitFor({
+        state: 'visible',
+        timeout: 10000
+      });
+
+      Logger.log('STEP PASSED: Practice page opened successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Practice page failed to open. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 
   async applyCoupon() {
-    Logger.log('STEP STARTED: Entering SAVE10 coupon');
+    Logger.log('STEP STARTED: Applying SAVE10 coupon');
 
-    await this.couponInput.fill('SAVE10');
+    try {
+      await this.couponInput.fill('SAVE10');
 
-    Logger.log('STEP PASSED: Coupon entered');
+      Logger.log('STEP PASSED: Coupon entered successfully');
 
-    Logger.log('STEP STARTED: Clicking apply coupon button');
+      await this.couponApply.click();
 
-    await this.couponApply.click();
+      Logger.log('STEP PASSED: Apply coupon button clicked successfully');
 
-    Logger.log('STEP PASSED: Apply coupon button clicked');
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Applying coupon failed. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 
   async exportCSV() {
-    Logger.log('STEP STARTED: Clicking export CSV button');
+    Logger.log('STEP STARTED: Exporting CSV');
 
-    await this.exportButton.click();
+    try {
+      await this.exportButton.click();
 
-    Logger.log('STEP PASSED: Export CSV button clicked');
+      Logger.log('STEP PASSED: Export CSV button clicked successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Export CSV failed. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 
   async copyLink() {
-    Logger.log('STEP STARTED: Clicking copy link button');
+    Logger.log('STEP STARTED: Copying practice page link');
 
-    await this.copyButton.click();
+    try {
+      await this.copyButton.click();
 
-    Logger.log('STEP PASSED: Copy link button clicked');
+      Logger.log('STEP PASSED: Copy link button clicked successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Copy link failed. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 }

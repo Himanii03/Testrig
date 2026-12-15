@@ -8,11 +8,8 @@ export const test = base.extend<{ signedIn: Timeout }>({
     try {
       await timeout.open();
       await timeout.signIn();
-      Logger.log('FIXTURE SUCCESS: Signed-in timeout fixture initialized');
       await use(timeout);
     } catch (error) {
-      const message = error instanceof Error ? error.message : String(error);
-      Logger.log(`FIXTURE FAILED: Signed-in timeout fixture | ${message}`);
       throw error;
     }
   }, { timeout: 20_000 }],

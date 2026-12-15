@@ -12,6 +12,7 @@ export class GlobalSetup {
   signOutButton: Locator;
 
   constructor(private page: Page) {
+
     this.userNameInput = this.page.getByLabel('User Name');
     this.passwordInput = this.page.getByLabel('Password');
     this.signInButton = this.page.getByTestId('member-sign-in');
@@ -19,42 +20,87 @@ export class GlobalSetup {
     this.sessionSource = this.page.getByTestId('session-source');
     this.signOutButton = this.page.getByTestId('member-sign-out');
 
-    Logger.log('GLOBAL SETUP: Locators initialized');
   }
 
   async open() {
     Logger.log('STEP STARTED: Opening global setup page');
 
-    await this.page.goto(practicePages.globalSetup());
+    try {
+      const response = await this.page.goto(
+        practicePages.globalSetup()
+      );
 
-    Logger.log('STEP PASSED: Global setup page opened successfully');
+      if (!response || !response.ok()) {
+        throw new Error(
+          `Global setup page failed to load. HTTP Status: ${response?.status() ?? 'No response'
+          }`
+        );
+      }
+
+      await this.userNameInput.waitFor({
+        state: 'visible',
+        timeout: 10000
+      });
+
+      Logger.log('STEP PASSED: Global setup page opened successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Global setup page failed to open. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 
   async signIn() {
-    Logger.log('STEP STARTED: Entering username');
+    Logger.log('STEP STARTED: Signing in');
 
-    await this.userNameInput.fill('tester');
+    try {
+      Logger.log('STEP STARTED: Entering username');
 
-    Logger.log('STEP PASSED: Username entered');
+      await this.userNameInput.fill('tester');
 
-    Logger.log('STEP STARTED: Entering password');
+      Logger.log('STEP PASSED: Username entered successfully');
 
-    await this.passwordInput.fill('playwright');
+      Logger.log('STEP STARTED: Entering password');
 
-    Logger.log('STEP PASSED: Password entered');
+      await this.passwordInput.fill('playwright');
 
-    Logger.log('STEP STARTED: Clicking sign-in button');
+      Logger.log('STEP PASSED: Password entered successfully');
 
-    await this.signInButton.click();
+      Logger.log('STEP STARTED: Clicking sign-in button');
 
-    Logger.log('STEP PASSED: Sign-in button clicked');
+      await this.signInButton.click();
+
+      Logger.log('STEP PASSED: Sign-in button clicked successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Sign-in failed. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 
   async signOut() {
-    Logger.log('STEP STARTED: Clicking sign-out button');
+    Logger.log('STEP STARTED: Signing out');
 
-    await this.signOutButton.click();
+    try {
+      await this.signOutButton.click();
 
-    Logger.log('STEP PASSED: Sign-out button clicked');
+      Logger.log('STEP PASSED: Sign-out button clicked successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Sign-out failed. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 }

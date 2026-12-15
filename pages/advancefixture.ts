@@ -9,13 +9,30 @@ export class AdvanceFixture {
   storeCurrency: Locator;
 
   constructor(private page: Page) {
-    Logger.log('FIXTURE PAGE: Initializing AdvanceFixture locators');
 
     this.signupEmail = this.page.getByTestId('signup-email');
     this.signupSubmit = this.page.getByTestId('signup-submit');
     this.signedInAs = this.page.getByTestId('signed-in-as');
     this.storeCurrency = this.page.getByTestId('store-currency');
 
-    Logger.log('FIXTURE PAGE: AdvanceFixture locators initialized');
+  }
+
+  async verifyPageLoaded() {
+    Logger.log('STEP STARTED: Verifying Advance Fixture page');
+
+    try {
+      await this.signupEmail.waitFor({
+        state: 'visible',
+        timeout: 10000
+      });
+
+      Logger.log('STEP PASSED: Advance Fixture page loaded successfully');
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Advance Fixture page failed to load. ${error instanceof Error ? error.message : String(error)}`
+      );
+      throw error;
+    }
   }
 }

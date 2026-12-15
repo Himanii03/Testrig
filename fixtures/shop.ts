@@ -29,8 +29,6 @@ export const shopTest = base.extend<{ currency: string; saveLogs: void }, { forE
       await use(page);
 
     } catch (error) {
-      const message = error instanceof Error ? error.message : String(error);
-      Logger.log(`FIXTURE FAILED: Shop setup for currency ${currency} | ${message}`);
       throw error;
     }
   },

@@ -1,6 +1,6 @@
 
 import { test as pageTest, expect } from './baseFixture';
-import { LoginPage } from '../pages/loginpage';
+import { LoginPage } from '../pages/LoginPage';
 import { ProductsPage } from '../pages/productspage';
 import { CartPage } from '../pages/cartpage';
 

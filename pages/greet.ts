@@ -7,16 +7,42 @@ export class Greet {
   greeting: Locator;
 
   constructor(private page: Page) {
+
     this.greeting = this.page.getByTestId('greeting');
 
-    Logger.log('GREET PAGE: Greeting locator initialized');
   }
 
   async open(name: string) {
     Logger.log(`STEP STARTED: Opening greeting page for ${name}`);
 
-    await this.page.goto(practicePages.parameterize(`&name=${name}`));
+    try {
+      const response = await this.page.goto(
+        practicePages.parameterize(`&name=${encodeURIComponent(name)}`)
+      );
 
-    Logger.log(`STEP PASSED: Greeting page opened for ${name}`);
+      if (!response || !response.ok()) {
+        throw new Error(
+          `Greeting page failed to load. HTTP Status: ${response?.status() ?? 'No response'
+          }`
+        );
+      }
+
+      await this.greeting.waitFor({
+        state: 'visible',
+        timeout: 10000
+      });
+
+      Logger.log(
+        `STEP PASSED: Greeting page opened successfully for ${name}`
+      );
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Greeting page failed to open for ${name}. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 }

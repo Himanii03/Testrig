@@ -19,16 +19,49 @@ export class AdvancedAnnotation {
   async open() {
     Logger.log('STEP STARTED: Opening Advanced Annotation page');
 
-    await this.page.goto(practicePages.advancedAnnotation());
+    try {
+      const response = await this.page.goto(
+        practicePages.advancedAnnotation()
+      );
 
-    Logger.log('STEP PASSED: Advanced Annotation page opened successfully');
+      if (!response || !response.ok()) {
+        throw new Error(
+          `Page failed to load. HTTP Status: ${response?.status() ?? 'No response'
+          }`
+        );
+      }
+
+      await this.chartBar.waitFor({
+        state: 'visible',
+        timeout: 10000
+      });
+
+      Logger.log(
+        'STEP PASSED: Advanced Annotation page opened successfully'
+      );
+
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Advanced Annotation page failed to open. ${error instanceof Error ? error.message : String(error)
+        }`
+      );
+
+      throw error;
+    }
   }
 
   async turnOnEmailAlerts() {
     Logger.log('STEP STARTED: Turning on email alerts');
 
-    await this.settingEmail.click();
+    try {
+      await this.settingEmail.click();
 
-    Logger.log('STEP PASSED: Email alerts button clicked');
+      Logger.log('STEP PASSED: Email alerts button clicked');
+    } catch (error) {
+      Logger.log(
+        `STEP FAILED: Turning on email alerts failed. ${error instanceof Error ? error.message : String(error)}`
+      );
+      throw error;
+    }
   }
 }

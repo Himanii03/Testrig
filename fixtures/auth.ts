@@ -24,12 +24,9 @@ export const authTest = base.extend<
     try {
       await use(workerAccount);
 
-      Logger.log(`FIXTURE SUCCESS: Account ${workerAccount.email} setup`);
 
     } catch (error) {
-      const message = error instanceof Error ? error.message : String(error);
-
-      Logger.log(`FIXTURE FAILED: Account ${workerAccount.email} setup | ${message}`);
+      throw error;
 
       throw error;
     }
